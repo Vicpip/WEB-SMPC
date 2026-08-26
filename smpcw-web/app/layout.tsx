@@ -35,6 +35,10 @@ export const metadata: Metadata = {
     locale: "es_MX",
     type: "website",
   },
+  icons: {
+    icon: "/favicon.png",
+    shortcut: "/favicon.ico",
+  },
 };
 
 export default function RootLayout({

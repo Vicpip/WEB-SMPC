@@ -10,6 +10,10 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "SMPC Admin",
   description: "Panel de administración de Servicios Main PC",
+  icons: {
+    icon: "/favicon.png",
+    shortcut: "/favicon.ico",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
