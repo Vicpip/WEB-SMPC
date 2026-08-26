@@ -13,11 +13,32 @@ export interface LazyVideoProps {
   videoProps?: VideoHTMLAttributes<HTMLVideoElement>;
 }
 
-/** Reproductor que difiere la carga del <video> hasta que el usuario presiona play. */
+function isEmbedUrl(url: string): boolean {
+  return url.includes("youtube.com/embed") || url.includes("youtu.be") || url.includes("vimeo.com");
+}
+
+/** Reproductor que difiere la carga del <video>/<iframe> hasta que el usuario presiona play. */
 export default function LazyVideo({ src, poster, title, className, style, videoProps }: LazyVideoProps) {
   const [isPlaying, setIsPlaying] = useState(false);
 
   if (isPlaying) {
+    if (isEmbedUrl(src)) {
+      const embedSrc = src.includes("youtube.com/embed")
+        ? `${src}${src.includes("?") ? "&" : "?"}autoplay=1`
+        : src;
+      return (
+        <iframe
+          src={embedSrc}
+          title={title ?? "Video"}
+          className={`object-cover ${className ?? ""}`}
+          style={style}
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          sandbox="allow-scripts allow-same-origin allow-presentation"
+          allowFullScreen
+        />
+      );
+    }
+
     return (
       <video
         src={src}
