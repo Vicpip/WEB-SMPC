@@ -1,0 +1,106 @@
+{
+  "id": "zd421",
+  "nombre": "Serie ZD421",
+  "modelos": ["ZD421 Thermal Transfer Rollo", "ZD421 Thermal Transfer Cartucho", "ZD421 Direct Thermal", "ZD421 Healthcare"],
+  "categoria": "impresoras",
+  "subcategoria": "desktop",
+  "tagline": "La impresora de escritorio avanzada con flexibilidad, fiabilidad y seguridad",
+  "descripcion_corta": "Sucesora directa de la popular Serie GK. La ZD421 es 30% más potente que ZD420 y 700% más que GK Series, con cartucho de cinta revolucionario de carga en segundos y opción de batería para uso portátil.",
+  "descripcion_larga": "La ZD421 se basa en el legado de las impresoras de la Serie GK de Zebra y ofrece no solo las funciones y capacidades de su predecesora, sino mucho más. Con arquitectura innovadora preparada para el futuro, es 30% más potente que la Serie ZD420 y un 700% más potente que la Serie GK. Esto permite ejecutar más tareas, realizar más operaciones en simultáneo, mantener la seguridad y estar preparado para lo que vendrá.",
+  "caracteristicas_clave": [
+    "Cartucho de cinta único en la industria — carga en segundos sin riesgo a equivocarse",
+    "Chip inteligente de cinta que avisa cuando debe reemplazarse",
+    "Sensor de material móvil de ancho completo para mayor compatibilidad",
+    "Opción de batería 2750 mAh para convertirla en impresora portátil",
+    "Interfaz de 5 íconos LED y 3 botones — mayor control que modelos anteriores",
+    "Kit inalámbrico actualizable en campo (Wi-Fi 802.11ac + Bluetooth 4.1)",
+    "Retrocompatible con GK Series, EPL y ZPL",
+    "Garantía estándar de 2 años",
+    "Print Touch (NFC) para emparejamiento con un toque",
+    "Certificación ENERGY STAR"
+  ],
+  "especificaciones": {
+    "sistema_operativo": "Link-OS®",
+    "resolucion": "203 ppp / 300 ppp (opcional)",
+    "memoria": "512 MB Flash · 256 MB SDRAM · 64 MB no volátil disponible · 8 MB SDRAM disponible",
+    "velocidad_maxima": {
+      "203ppp": "6 ips / 152 mm por segundo",
+      "300ppp": "4 ips / 102 mm por segundo"
+    },
+    "ancho_maximo_impresion": {
+      "203ppp": "104 mm / 4.09 in",
+      "300ppp": "108 mm / 4.27 in",
+      "cartucho": "104 mm para 203 y 300 ppp"
+    },
+    "sensores": "Marca negra/reflexivo móvil de ancho completo · brecha/transmisible de varias posiciones",
+    "material": {
+      "longitud_etiqueta_max": "991 mm / 39.0 in",
+      "longitud_etiqueta_min": "6.4 mm / 0.25 in",
+      "ancho_termica_directa": "15 mm a 108 mm / 0.585 in a 4.25 in",
+      "ancho_tt_rollo": "15 mm a 112 mm / 0.585 in a 4.41 in",
+      "ancho_tt_cartucho": "15 mm a 118 mm / 0.585 in a 4.65 in",
+      "rollo_maximo_diametro": "127 mm / 5.0 in externo",
+      "nucleo_interno": "12.7 mm y 25.4 mm estándar · 38.1, 50.8 y 76.2 mm con adaptadores",
+      "grosor": "0.08 mm mín · 0.19 mm máx",
+      "tipos": "Rollo o abanico, troquelado o continuo, brazaletes, inventario de tags, recibos"
+    },
+    "cinta": {
+      "rollo_diametro_externo": "66 mm (300 m) · 34 mm (74 m)",
+      "longitud": "300 m / 984 ft (rollo) · 74 m / 243 ft (rollo y cartucho)",
+      "proporcion": "1:4 cinta a material (300 m) · 1:1 (74 m)",
+      "ancho": "33.8 mm a 109.2 mm / 1.33 in a 4.3 in",
+      "cartucho_ancho": "109.2 mm / 4.3 in",
+      "nucleo": "25.4 mm (300 m) · 12.7 mm (74 m)"
+    },
+    "conectividad_estandar": "USB 2.0 · USB Host",
+    "conectividad_opcional": "Ethernet 10/100 · Wi-Fi 802.11ac + Bluetooth 4.1 (doble banda) · RS-232 DB-9",
+    "instalado_fabrica": "Ethernet 10/100 · Wi-Fi 802.11ac + Bluetooth 4.1",
+    "interfaz": "5 íconos LED de estado · 3 botones · OpenACCESS para carga fácil de materiales",
+    "temperatura_operacion": "4.4°C a 41°C / 40°F a 105°F",
+    "temperatura_almacenamiento": "-40°C a 60°C / -40°F a 140°F",
+    "humedad_operacion": "10% a 90% sin condensación",
+    "humedad_almacenamiento": "5% a 95% sin condensación",
+    "especificaciones_electricas": "100-240 VCA autodetectable (PFC) · 50-60 Hz · ENERGY STAR · IEC60601-1 (modelos healthcare)",
+    "dimensiones": {
+      "termica_directa": "220.8 × 177.5 × 150.7 mm · 1.35 kg / 2.98 lb",
+      "tt_rollo": "267 × 202 × 189 mm · 2.05 kg / 4.52 lb",
+      "tt_cartucho": "254 × 202 × 177 mm · 2.3 kg / 5.0 lb"
+    },
+    "firmware": "ZPL II · EPL 2 · XML · ZBI · PDF Direct",
+    "homologaciones": "IEC 60950-1 · IEC 62368-1 · EN55022 · EN55024 · FCC · ICES-003 · CE · NOM · VCCI · C-Tick · KCC · SABS · BIS",
+    "garantia": "2 años estándar"
+  },
+  "opciones_accesorios": {
+    "manejo_materiales": ["Dispensador/despegador (instalable en campo)", "Cortador (instalable en campo)"],
+    "comunicaciones": "Ethernet 10/100 · Wi-Fi 802.11ac + Bluetooth 4.1 (instalable campo o fábrica) · RS-232",
+    "bateria": "2750 mAh para turno completo de impresión",
+    "estuche": "Con correa de hombro y manijas para uso portátil",
+    "teclado": "ZKDU para soluciones de impresión independientes",
+    "soporte_montaje": "Para mostradores o estanterías",
+    "fuente_cerrada": "Para instalación sin cables visibles"
+  },
+  "mercados_aplicaciones": {
+    "retail": ["Etiquetas de repisas", "Rebajas de precios", "Etiquetas de devoluciones", "Etiquetas de activos e inventario", "Recibos", "Farmacia"],
+    "salud": ["Laboratorios y muestras", "Recetas", "Brazaletes de identificación", "Bolsas de sangre y transfusión", "Historial clínico", "Activos"],
+    "transporte_logistica": ["Etiquetas de envío y recepción", "Comprobantes de empaque", "Activos"],
+    "manufactura_ligera": ["Representación", "Etiquetas de productos", "Indumentaria", "WIP", "Inventario", "Envío"],
+    "gobierno": ["Activos", "Registros"],
+    "hoteleria": ["Recordatorios de servicio", "Billetaje"]
+  },
+  "imagen_producto": "/IMG/03_Printers/ZD400/ZD400.png",
+   "imagenes_adicionales": [
+    "/IMG/03_Printers/ZD400/ZD400-1.png",
+    "/IMG/03_Printers/ZD400/ZD400-2.png",
+    "/IMG/03_Printers/ZD400/ZD400-3.png",
+    "/IMG/03_Printers/ZD400/ZD400-4.png",
+    "/IMG/03_Printers/ZD400/ZD400-5.jpg",
+    "/IMG/03_Printers/ZD400/ZD400-6.jpg"
+  ],
+  "pdf_path": "/pdf_zebra/hoja-de-especificaciones-de-las-impresoras-de-escritorio-zd421-de-4-pulgadas.pdf",
+  "pdf_disponible": true,
+  "contacto_smpc": {
+    "telefono": "5517834605",
+    "email": "ventas@mainservicepc.com",
+    "web": "https://mainservicepc.com"
+  }
+}

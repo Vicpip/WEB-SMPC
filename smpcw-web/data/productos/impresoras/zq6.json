@@ -1,0 +1,120 @@
+{
+  "id": "zq6",
+  "nombre": "Serie ZQ6",
+  "modelos": ["ZQ610 Plus", "ZQ620 Plus", "ZQ630 Plus", "ZQ630 Plus RFID"],
+  "categoria": "impresoras",
+  "subcategoria": "movil",
+  "tagline": "Premium mobile label and receipt printers for maximum productivity",
+  "descripcion_corta": "La primera impresora móvil de la industria con Wi-Fi 6. Combina batería de alto desempeño, pantalla a color grande y Power Smart Print Technology para ahorrar hasta 30% de energía. IP54, resistente a caídas y retrocompatible con accesorios QLn.",
+  "descripcion_larga": "La ZQ6 Series toma la popular plataforma QLn y la lleva a un nuevo nivel con tecnología avanzada que impulsa productividad, facilidad de uso y capacidad de administración. Una pantalla a color grande elimina las conjeturas sobre el estado de la impresora. Tecnología de batería avanzada y mayor capacidad de batería energizan cada minuto del turno más largo. La función de activación instantánea asegura que la ZQ6 Series nunca duerma en el trabajo.",
+  "caracteristicas_clave": [
+    "Primera impresora móvil de la industria con Wi-Fi 6/6E y WPA3",
+    "802.11r para roaming rápido y acceso continuo en movimiento",
+    "Activación instantánea sobre Wi-Fi y Bluetooth — nunca inactiva",
+    "Pantalla a color grande (288×240 píxeles) personalizable con WML",
+    "Power Smart Print Technology™ — ahorra 20-30% de energía de batería",
+    "Batería PowerPrecision+ con métricas en tiempo real para gestión de flota",
+    "Resistente a caídas 1.52m/1.83m sobre concreto · IP54",
+    "Retrocompatible con accesorios de la serie QLn",
+    "RFID disponible en ZQ630 Plus RFID",
+    "Diseño empresarial: over-molding, pantalla templada, diseño sin costuras"
+  ],
+  "especificaciones": {
+    "sistema_operativo": "Link-OS",
+    "resolucion": "203 ppp / 8 puntos por mm",
+    "memoria": "256 MB RAM · 512 MB Flash",
+    "velocidad_maxima": "Hasta 4.5 ips / 115 mm por segundo",
+    "ancho_maximo_impresion": {
+      "ZQ610_Plus": "48 mm / 1.9 in",
+      "ZQ620_Plus": "72 mm / 2.8 in",
+      "ZQ630_Plus": "104 mm / 4.1 in"
+    },
+    "longitud_impresion": {
+      "minima": "12.7 mm / 0.5 in",
+      "maxima": "813 mm / 32 in"
+    },
+    "material": {
+      "ancho_ZQ610": "25 mm a 55.4 mm / 1.0 in a 2.18 in",
+      "ancho_ZQ620": "25 mm a 79 mm / 1.0 in a 3.125 in",
+      "ancho_ZQ630_linered": "51 mm a 112 mm / 2.0 in a 4.4 in",
+      "ancho_ZQ630_linerless": "51 mm a 104 mm / 2.0 in a 4.1 in",
+      "rollo_max_ZQ610": "55.9 mm OD en núcleo 19 mm o 34.9 mm",
+      "rollo_max_ZQ620_630": "66 mm OD en núcleo 19 mm o 34.9 mm",
+      "grosor": "2.3 mil a 5.5 mil (tag) o 6.5 mil (etiqueta)",
+      "tipos": "Troquelados, linerless, recibos, RFID (ZQ630 Plus RFID), marca negra y brecha"
+    },
+    "bateria": {
+      "ZQ610_Plus": "3250 mAh (nominal) · 23.4 Wh · PowerPrecision+ Li-Ion",
+      "ZQ620_Plus": "3250 mAh (nominal) · 23.4 Wh · PowerPrecision+ Li-Ion",
+      "ZQ630_Plus": "6600 mAh (nominal) · 47.5 Wh · PowerPrecision+ Li-Ion"
+    },
+    "wifi": {
+      "estandar": "802.11ax Wi-Fi 6 / Wi-Fi 6E",
+      "caracteristicas": "Simultáneo con Bluetooth 5.3 · MIMO · WPA3 · WPA2 · WPA · 802.11r · 802.11k · 802.11v",
+      "bandas": "2.4 GHz y 5 GHz",
+      "seguridad": "TKIP · AES · EAP-FAST · EAP-TTLS · EAP-TLS · PEAP · LEAP"
+    },
+    "bluetooth": "Bluetooth 4.2 Classic y BLE · Modos de seguridad 1-4 · Made for iPhone/iPad",
+    "ethernet": "10/100 vía cradle de carga Ethernet",
+    "usb": "USB 2.0 full-speed · Mini-B con alivio de tensión",
+    "serial": "RS-232C 14 pines hasta 115.2 Kbps",
+    "temperatura_operacion": "-20°C a 50°C / -4°F a 122°F",
+    "temperatura_almacenamiento": "-25°C a 65°C / -13°F a 149°F",
+    "humedad": "10% a 90% sin condensación",
+    "resistencia_caidas": {
+      "ZQ610_ZQ620": "1.52 m / 5 ft sobre concreto",
+      "ZQ630": "1.83 m / 6 ft sobre concreto"
+    },
+    "sellado": "IP54",
+    "procesador": "400 MHz 32-bit ARM",
+    "dimensiones": {
+      "ZQ610_Plus": "170.9 × 91.4 × 72.4 mm",
+      "ZQ620_Plus": "173.7 × 117.9 × 76.9 mm",
+      "ZQ630_Plus": "186.7 × 165.1 × 82.5 mm"
+    },
+    "peso_con_bateria": {
+      "ZQ610_Plus": "0.6 kg / 1.33 lb",
+      "ZQ620_Plus": "0.73 kg / 1.6 lb",
+      "ZQ630_Plus": "1.1 kg / 2.45 lb"
+    },
+    "homologaciones": "FCC Parte 15 Subparte B · EN55022 · EN60950 · EN55024 · CE · TUV · CSA · ENERGY STAR",
+    "garantia": "1 año estándar"
+  },
+  "funciones_estandar": [
+    "iOS, Android y Windows Mobile",
+    "Impresión térmica directa de códigos de barras, texto y gráficos",
+    "CPCL, EPL y ZPL",
+    "Clip de cinturón incluido",
+    "Modo despegue/presentación fácil de usar",
+    "Sensor de etiqueta presente",
+    "Barra de desgarro para dispensado fácil",
+    "Diseño clamshell para carga fácil de material",
+    "Soporte de administración: SNMP · Avalanche · Printer Profile Manager Enterprise · SOTI Connect · 42Gears",
+    "Navegación de 5 botones y 2 teclas definibles por software",
+    "Alertas de color en pantalla",
+    "QR de ayuda en páginas web"
+  ],
+  "mercados_aplicaciones": {
+    "retail": ["Etiquetas de estanterías", "Rebajas", "Etiquetas de reposición", "POS móvil", "BOPIS/BOPAC", "Merchandising"],
+    "manufactura_almacen": ["Pick and pack", "Materias primas", "Productos terminados", "Etiquetas RFID (ZQ630 Plus RFID)"],
+    "transporte_logistica": ["Recepción", "Almacenamiento", "Logística inversa"],
+    "inventario": ["Conteo cíclico", "Cross-docking", "Picking", "Staging", "Packing", "Shipping"]
+  },
+  "imagen_producto": "/IMG/03_Printers/ZQ600/ZQ600.png",
+  "imagenes_adicionales": [
+    "/IMG/03_Printers/ZQ600/ZQ600-1.png",
+    "/IMG/03_Printers/ZQ600/ZQ600-2.png",
+    "/IMG/03_Printers/ZQ600/ZQ600-3.png",
+    "/IMG/03_Printers/ZQ600/ZQ600-4.png",
+    "/IMG/03_Printers/ZQ600/ZQ600-5.png",
+    "/IMG/03_Printers/ZQ600/ZQ600-6.jpg",
+    "/IMG/03_Printers/ZQ600/ZQ600-7.jpg"
+  ],
+  "pdf_path": "/pdf_zebra/zq6-series-mobile-printers-specification-sheet.pdf",
+  "pdf_disponible": true,
+  "contacto_smpc": {
+    "telefono": "5517834605",
+    "email": "ventas@mainservicepc.com",
+    "web": "https://mainservicepc.com"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "fxr90",
+  "nombre": "FXR90",
+  "modelos": [
+    "FXR90 Sin antena integrada (4 puertos externos)",
+    "FXR90 Con antena integrada (4 puertos externos)",
+    "FXR90 Con antena integrada (8 puertos externos)"
+  ],
+  "categoria": "rfid",
+  "subcategoria": "fixed-rfid",
+  "tagline": "Lectores fijos ultrarresistentes — diseño sólido y confiable en condiciones exigentes",
+  "descripcion_corta": "El lector RFID fijo más resistente de Zebra. Certificación doble IP65+IP67, temperatura de operación -40°C a 65°C, Wi-Fi 6 + Bluetooth 5.3 + 5G + GPS + CBRS integrados y más de 1300 etiquetas/segundo.",
+  "descripcion_larga": "En un contexto en el que cada vez más industrias eligen infraestructura de RFID fija para el seguimiento de activos, necesita un lector diseñado que pueda operar en cualquier lugar, incluso en los entornos más hostiles como los que se encuentran en los sectores de transporte/logística, almacenamiento y fabricación. Los FXR90 se construyen para condiciones extremas, tanto en interiores como al aire libre, con sellado de grado industrial con calificaciones dobles IP65 e IP67. Ganador del Best New Product Award de RFID Journal.",
+  "caracteristicas_clave": [
+    "Doble sellado IP65 + IP67 — para exteriores, lavados diarios y ambientes hostiles",
+    "Temperatura de operación extendida: -40°C a 65°C — la más amplia de su clase",
+    "Más de 1300 etiquetas por segundo con sensibilidad -92 dBm",
+    "Antena RFID integrada: alcance nominal 55 ft (16.7m) · máximo 100 ft (30.5m)",
+    "Wi-Fi 6 + Bluetooth 5.3 + 5G + GPS/GNSS + CBRS integrados",
+    "Configuraciones de antena: integrada + 4 puertos · 4 puertos · 8 puertos RP-TNC externos",
+    "NFC (tocar para emparejar) para configuración y administración simplificada",
+    "IoT Connector para datos cloud sin programación",
+    "Opciones de montaje al ras y VESA articulado",
+    "Opciones de alimentación: CA/CC IP67 · CC/CC IP67 · PoE/PoE+ · 12-24VDC directo",
+    "Conectores M12 sellados de alta resistencia para máxima confiabilidad",
+    "Ganador Best New Product Award — RFID Journal"
+  ],
+  "especificaciones": {
+    "sistema": {
+      "cpu": "NXP iMX8 Mini Quad Cortex-A53",
+      "sistema_operativo": "Linux",
+      "memoria": "2 GB LP DDR4 RAM · 16 GB eMMC Flash",
+      "criptografia": "Seguridad de capa de transporte Ver. 1.2, 1.3 · FIPS 140-2"
+    },
+    "rfid": {
+      "motor": "Tecnología de radio privada de Zebra",
+      "velocidad_maxima": "Más de 1300 etiquetas por segundo",
+      "sensibilidad_receptor": "-92 dBm",
+      "protocolo_aereo": "ISO 18000-6C (EPC Clase 1 Gen2V2)",
+      "alcance_maximo": "100 ft / 30.5m (con etiquetas y configuración específicas)",
+      "alcance_nominal_antena_integrada": "55 ft / 16.7m",
+      "alcance_escritura_codificacion": "15 ft / 4.5m (antena integrada)",
+      "ganancia_antena_integrada": "7 dBi",
+      "amplitud_haz_antena_integrada": "72°",
+      "configuraciones_puertos": [
+        "Antena integrada con 4 puertos de antena externos",
+        "4 puertos de antena RP-TNC externos",
+        "8 puertos de antena RP-TNC externos"
+      ],
+      "frecuencias_potencia": {
+        "puertos_externos_sin_poe": "EE.UU.: 902-928 MHz · 0-33 dBm · UE: 865-868 MHz · 0-33 dBm · Japón: 916-921 MHz (LBT) · 0-33 dBm",
+        "antena_integrada_todas_alimentaciones": "EE.UU.: 902-928 MHz · 0-29 dBm · UE: 865-868 MHz · 0-28.8 dBm · Japón: 0-29.0 dBm",
+        "puertos_externos_con_poe": "EE.UU.: 902-928 MHz · 0-31.5 dBm · UE: 865-868 MHz · 0-31.5 dBm",
+        "antena_integrada_sistema_rf": "EE.UU.: 0-36 dBm (EIRP) · UE: 0-33 dBm (ERP) · Japón: 0-36 dBm (EIRP)"
+      }
+    },
+    "wifi": {
+      "estandar": "IEEE 802.11ax/ac/a/b/g/n · 2x2 MU-MIMO · IPv4",
+      "velocidad_5GHz": "Hasta 1.2 Gbps",
+      "velocidad_24GHz": "Hasta 458 Mbps",
+      "seguridad": "WEP/TKIP/AES CCMP/AES GCMP/WAPI/AES CMAC/AES/CCMP"
+    },
+    "bluetooth": "Clase 1 · Bluetooth v5.3 + BLE",
+    "emparejamiento": "SSP · NFC (tocar para emparejar)",
+    "celular_wan": {
+      "bandas_5g": "FR1: n1/2/3/5/7/8/12/13/14/18/20/25/26/28/29/30/38/40/41/48/66/70/71/75/76/77/78/79",
+      "bandas_4g": "B1/2/3/4/5/7/8/12/13/14/17/18/19/20/25/26/28/29/30/32/34/38/39/40/41/42/43/48/66/71",
+      "bandas_3g": "B1/B2/B4/B5/B8/B19"
+    },
+    "gps": "GPS/GLONASS/BDS/Galileo/QZSS/GNSS",
+    "sim": "1 Nano SIM + 1 eSIM",
+    "indicadores_visuales": ["Alimentación", "Actividad", "Estado", "Aplicación", "Ethernet", "Bluetooth", "Wi-Fi", "Celular"],
+    "alimentacion": {
+      "opciones": [
+        "12-24 VDC directo vía cables flexibles",
+        "Fuente CA/CC sellada IP67 para exteriores e interiores",
+        "Fuente CC/CC sellada IP67",
+        "PoE+ (802.3at)",
+        "PoE (802.3af)"
+      ]
+    },
+    "conexiones_red": "Gigabit Ethernet · WLAN · WPAN · WWAN 5G · CBRS",
+    "servicios_red": "DHCP · HTTPS · FTPS · SFPT · SSH · HTTP · FTP · SNMP · NTP",
+    "comunicaciones": "2 USB host · USB cliente",
+    "gpio": "4 entradas / 4 salidas",
+    "voltaje_gpio": "Entrada +24 VCC / +12 VCC · Salida +24 VCC/1A · +12 VCC/250 mA",
+    "sellado": "IP65 + IP67",
+    "temperatura_operacion": "-40°C a 65°C / -40°F a 149°F",
+    "temperatura_almacenamiento": "-40°C a 70°C / -40°F a 158°F",
+    "humedad": "5% a 95% sin condensación",
+    "vibracion": "MIL-STD-810, Método 514, Procedimiento I",
+    "altitud": "MIL-STD-810, Método 500",
+    "radiacion_solar": "IEC60068-2-5, Procedimiento A",
+    "niebla_salina": "MIL-STD-810H, Método 509.7",
+    "esd": "±15 kV descarga de aire · ±8 kV descarga directa · ±8 kV indirecta",
+    "material_carcasa": "Aluminio moldeado (cuerpo) · Combinación policarbonato/tereftalato de polibutileno (radomos de antenas)",
+    "dimensiones": {
+      "sin_antena_con_soportes": "33.5 × 25.4 × 5.5 cm / 13.2 × 10.0 × 2.2 in",
+      "sin_antena_sin_soportes": "29.1 × 25.4 × 5.2 cm / 11.5 × 10.0 × 2.0 in",
+      "con_antena_con_soportes": "33.5 × 25.4 × 7.38 cm / 13.2 × 10.0 × 2.9 in",
+      "con_antena_sin_soportes": "29.1 × 25.4 × 7.08 cm / 11.5 × 10.0 × 2.8 in"
+    },
+    "peso": {
+      "solo_lector_con_soporte": "2.70 kg / 5.95 lb",
+      "solo_lector_sin_soporte": "2.50 kg / 5.50 lb",
+      "con_antena_con_soporte": "3.07 kg / 6.75 lb",
+      "con_antena_sin_soporte": "2.86 kg / 6.30 lb"
+    },
+    "montaje": "Montaje al ras incluido · Opción VESA articulado para soporte universal",
+    "cumplimiento_normativo": {
+      "proteccion": "UL 62368-1 · IEC 62368-1 · EN 62368-1",
+      "rfi_emc": "FCC Part 15 · RSS210 · RSS247 · EN 302 208 · EN 300 328 · EN 300 440 · EN 301 893 · EN 303 413 · EN 301 489-1/13/25 · ICES-003 Clase A",
+      "sar_mpe": "FCC 47CFR2:OET Boletín 65 · EN 50364 · EN 50566",
+      "otro": "RoHS · WEEE · cumple con TAA",
+      "sobretension": "±4 KV (EN61000-4-5)"
+    },
+    "garantia": "1 año estándar"
+  },
+  "iot_connector": "Datos de dispositivos periféricos a la nube de manera simple y uniforme · sin programación · protocolos IoT estándar",
+  "mercados_aplicaciones": {
+    "transporte_logistica": ["Seguimiento de equipaje", "Recuento de ciclos", "Localización de artículos", "Cadena de frío", "Seguimiento de objetos de transporte retornables (RTO)", "Seguimiento de activos"],
+    "manufactura": ["Seguimiento de trabajos en curso (WIP)", "Inventario de materias primas", "Seguimiento de tuberías/servicios públicos", "Seguimiento de RTO", "Automatización de fabricación"],
+    "gobierno": ["Armado de kits", "Seguimiento de activos", "Control de activos de vehículos", "Cadena de custodia", "Control de persona"]
+  },
+  "imagen_producto": "/IMG/01_RFID/FXR90/fxr90-integrated-antenna-photography-product-render-utility-front-16x9-3600x2025.png",
+  "imagenes_adicionales": [
+    "/IMG/01_RFID/FXR90/fxr90-integrated-antenna-photography-product-render-utility-back-left-16x9-3600x2025.png"
+  ],
+  "pdf_path": "/pdf_zebra/hoja-de-especificaciones-de-lectores-fijos-ultrarresistentes-fxr90.pdf",
+  "pdf_disponible": true,
+  "contacto_smpc": {
+    "telefono": "5517834605",
+    "email": "ventas@mainservicepc.com",
+    "web": "https://mainservicepc.com"
+  }
+}

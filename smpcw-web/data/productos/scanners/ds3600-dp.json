@@ -1,0 +1,109 @@
+{
+  "id": "ds3600-dp",
+  "nombre": "DS3600-DP",
+  "modelos": ["DS3608-DP (cableado)", "DS3678-DP (inalámbrico)"],
+  "categoria": "scanners",
+  "subcategoria": "industrial",
+  "serie": "DS3600",
+  "tagline": "Desempeño imbatible para el marcado directo de piezas (DPM)",
+  "descripcion_corta": "Escáner ultrarresistente especializado en marcado directo de piezas (DPM) para manufactura. Captura cualquier tipo de DPM: grabado con láser, puntos, tinta, moldes de inyección, además de códigos 1D/2D estándar. IP65/IP68 · 10 ft drop.",
+  "descripcion_larga": "Todos los días, los trabajadores de la planta de fabricación escanean miles de piezas de marcado directo necesarias para proteger la calidad de los productos y cumplir con normativas de trazabilidad. El DS3600-DP ofrece captura instantánea del marcado directo de piezas, además de prácticamente cualquier código de barras impreso en 1D y 2D. Sistema de iluminación avanzado con luz directa, difusa y oblicua para capturar marcas en cualquier tipo de superficie.",
+  "caracteristicas_clave": [
+    "PRZM Intelligent Imaging — captura literalmente cualquier tipo de DPM",
+    "Captura DPM en cualquier tamaño, superficie, contraste o densidad",
+    "Tipos de DPM: grabado con láser · puntos · tinta · grabado químico · moldes de inyección · fundición · pulverización térmica",
+    "Sistema de iluminación avanzado: luz directa + difusa + oblicua",
+    "El mismo escáner captura DPM Y códigos 1D/2D impresos estándar",
+    "Caídas desde 10 ft/3m sobre concreto · 7500 golpes · IP65/IP68",
+    "Más de 100,000 escaneos por carga con batería PowerPrecision+",
+    "Base con sellado IP65 · 250,000 inserciones · tecnología Connect+",
+    "Label Parse+ para información GS1 y administración de inventario",
+    "MDF — hasta 20 códigos con una sola lectura",
+    "Virtual Tether — alerta cuando el escáner abandona el área de trabajo",
+    "Network Connect for Automation — conexión directa a red Ethernet industrial"
+  ],
+  "especificaciones": {
+    "fisico": {
+      "dimensiones_cableado": "18.5 × 7.7 × 13.2 cm / 7.3 × 3.0 × 5.2 in",
+      "dimensiones_inalambrico": "18.5 × 7.7 × 14.3 cm / 7.3 × 3.0 × 5.6 in",
+      "peso_cableado": "304g / 10.72 oz",
+      "peso_inalambrico": "402g / 14.18 oz",
+      "color": "Verde industrial"
+    },
+    "rendimiento": {
+      "sensor": "1280 × 960 píxeles",
+      "iluminacion": {
+        "directa": "Dos (2) LED de color blanco cálido",
+        "difusa": "Anillo de LED de 634 nm color rojo",
+        "modo_dpm": "Iluminación oblicua directa para superficies de bajo contraste"
+      },
+      "puntero": "Láser de 655 nm",
+      "campo_visual": "Horizontal: 31° · Vertical: 23°",
+      "contraste_minimo": "Diferencia reflectante mínima del 15%",
+      "sesgo_inclinacion_rotacion": "±60° / ±60° / ±360°",
+      "lecturas_por_carga": "Más de 100,000"
+    },
+    "bateria": {
+      "tipo": "Li-Ion PowerPrecision+ recargable",
+      "capacidad": "3100 mAh"
+    },
+    "interfaces_host": "USB · RS232 · Cuña de teclado · Ethernet industrial (EtherNet/IP · Profinet · Modbus TCP · TCP/IP)",
+    "alimentacion": {
+      "host": "4.5 V CC mín · 5.5 V CC máx",
+      "externa": "11.4 V CC mín · 12.6 V CC máx"
+    },
+    "conectividad_inalambrica": {
+      "bluetooth": "Clase 1 · versión 4.0 LE · puerto serie SPP · perfiles HID",
+      "velocidad_datos": "3 Mbit/s (2.1 Mbit/s) convencional · 1 Mbit/s (0.27 Mbit/s) BLE",
+      "alcance_radio": "Clase 1: mínimo 300 ft (100m) · Clase 2: mínimo 30 ft (10m)"
+    },
+    "ambiente": {
+      "temperatura_operacion_cableado": "-30°C a 50°C / -22°F a 122°F",
+      "temperatura_operacion_inalambrico": "-20°C a 50°C / -4°F a 122°F",
+      "temperatura_almacenamiento": "-40°C a 70°C / -40°F a 158°F",
+      "humedad": "5% a 95% sin condensación",
+      "caidas": {
+        "DS36X8": "10 ft / 3m a temperatura ambiente",
+        "DS3678": "8 ft / 2.4m de -20°C a 50°C",
+        "DS3608": "8 ft / 2.4m de -30°C a 50°C"
+      },
+      "golpes": "7500 giros en 3.3 pies / 1m",
+      "sellado": "Escáner: IP65 + IP68 · Base FLB: IP65",
+      "esd": "±20 kV descarga de aire · ±10 kV descarga directa · ±10 kV indirecta",
+      "inmunidad_luz": "0 a 108,000 lux (luz solar directa)"
+    },
+    "simbologias": {
+      "1D": "Code 39 · Code 128 · Code 93 · Codabar/NW7 · Code 11 · MSI Plessey · UPC/EAN · I 2 of 5 · Korean 3 of 5 · GS1 DataBar · Base 32",
+      "2D": "PDF417 · Micro PDF417 · códigos compuestos · TLC-39 · Aztec · DataMatrix · MaxiCode · QR Code · Micro QR · Han Xin · códigos postales",
+      "especiales": "Soporte para IUID — análisis y separación de campos IUID"
+    },
+    "rangos_decodificacion_dpm": {
+      "nota": "Rangos medidos con modo DPM, códigos en papel fotográfico y luz ambiental inferior a 30 fcd",
+      "Code_39_3mil": "0.5 cm a 7.1 cm / 0.2 a 2.8 in",
+      "Code_39_5mil": "0.5 cm a 7.1 cm / 0.2 a 2.8 in",
+      "PDF_417_6_6mil": "0.5 cm a 8.1 cm / 0.2 a 3.2 in",
+      "Datamatrix_5mil": "1.0 cm a 6.3 cm / 0.4 a 2.5 in",
+      "Datamatrix_10mil": "0 cm a 8.6 cm / 0 a 3.4 in"
+    },
+    "garantia": "Escáner y base: 36 meses · Batería: 12 meses"
+  },
+  "datacapture_dna": ["123Scan", "Blood Bag Parse+", "Label Parse+", "Multi-code Data Formatting", "PowerPrecision+", "Preferred Symbol", "PRZM Intelligent Imaging", "Remote Diagnostics", "Remote Management", "Scanner Control Application", "ScanSpeed Analytics", "Scan-to-Connect", "Software Development Kit", "UDI Scan+", "Virtual Tether", "WiFi Friendly Mode"],
+  "mercados_aplicaciones": {
+    "manufactura": ["Trazabilidad de piezas con DPM", "Control de calidad", "Seguimiento en línea de producción", "Cumplimiento normativo de trazabilidad"],
+    "almacen": ["Recepción hasta envío", "Seguimiento y trazabilidad punta a punta"]
+  },
+  "imagen_producto": "/IMG/05_Scanners/ds3600-app-manufacturing-ultra-rugged-scanner-5x4-3600.jpg",
+  "imagenes_adicionales": [
+    "/IMG/05_Scanners/DS3600XR/ds3600-xr-photography-product-group.jpg",
+    "/IMG/05_Scanners/DS3600XR/ds3608-xr-photography-product-render-utility-front-left-1x1-800x800.png",
+    "/IMG/05_Scanners/DS3600XR/ds3608-xr-photography-product-render-utility-front-right-1x1-800x800.png",
+    "/IMG/05_Scanners/DS3600XR/gov-photography-application-ds3600-navy-aircraft-carrier-inventory-v2.jpg"
+  ],
+  "pdf_path": "/pdf_zebra/hoja-de-especificaciones-del-escáner-ultrarresistente-ds3600-dp.pdf",
+  "pdf_disponible": true,
+  "contacto_smpc": {
+    "telefono": "5517834605",
+    "email": "ventas@mainservicepc.com",
+    "web": "https://mainservicepc.com"
+  }
+}

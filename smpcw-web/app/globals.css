@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+/* ── Design Tokens ─────────────────────────────────────────── */
+:root {
+  --color-bg:      #08090A;
+  --color-navy:    #0F1B3D;
+  --color-primary: #1B5FBB;
+  --color-accent:  #00A7E1;
+  --color-cream:   #F0F4FF;
+  --color-border:  rgba(255, 255, 255, 0.08);
+}
+
+/* ── Tailwind v4 Theme ──────────────────────────────────────── */
+@theme inline {
+  --color-bg:      var(--color-bg);
+  --color-navy:    var(--color-navy);
+  --color-primary: var(--color-primary);
+  --color-accent:  var(--color-accent);
+  --color-cream:   var(--color-cream);
+
+  --font-bebas:  var(--font-bebas-neue);
+  --font-inter:  var(--font-inter-var);
+  --font-dmsans: var(--font-dm-sans);
+}
+
+/* ── Base ───────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 72px;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-cream);
+  font-family: var(--font-inter-var), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Glass Card ─────────────────────────────────────────────── */
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 32px rgba(0, 0, 0, 0.5);
+  border-radius: 20px;
+}
+
+.glass-card:hover {
+  border-color: rgba(27, 95, 187, 0.4);
+  box-shadow: 0 8px 40px rgba(27, 95, 187, 0.15);
+  transition: all 0.3s ease;
+}
+
+/* ── Product Glow ───────────────────────────────────────────── */
+.product-glow {
+  filter: drop-shadow(0 0 40px rgba(27, 95, 187, 0.45));
+}
+
+/* ── Hero Gradient Overlay ──────────────────────────────────── */
+.hero-gradient {
+  background: radial-gradient(
+    ellipse at 80% 50%,
+    rgba(27, 95, 187, 0.08) 0%,
+    transparent 60%
+  );
+}
+
+/* ── Logo Marquee ───────────────────────────────────────────── */
+@keyframes logo-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-logo-marquee {
+  animation: logo-marquee 30s linear infinite;
+}
+
+/* ── Custom Scrollbar ───────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 3px;
+}
+
+/* ── Focus Ring ─────────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* ── Blog Content (contentHtml del CMS) ─────────────────────── */
+.blog-content {
+  color: rgba(240, 244, 255, 0.80);
+  font-family: var(--font-inter-var), system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+}
+.blog-content > * + * {
+  margin-top: 1.25em;
+}
+.blog-content h2 {
+  font-family: var(--font-bebas-neue), sans-serif;
+  text-transform: uppercase;
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.1;
+  color: var(--color-cream);
+  margin-top: 1.75em;
+}
+.blog-content h3 {
+  font-family: var(--font-dm-sans), sans-serif;
+  font-size: 20px;
+  color: var(--color-cream);
+  margin-top: 1.5em;
+}
+.blog-content ul,
+.blog-content ol {
+  padding-left: 1.5em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+.blog-content ul {
+  list-style: disc;
+}
+.blog-content ol {
+  list-style: decimal;
+}
+.blog-content a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.blog-content img {
+  border-radius: 16px;
+  max-width: 100%;
+  height: auto;
+}
+.blog-content strong {
+  color: var(--color-cream);
+}
+.blog-content blockquote {
+  border-left: 3px solid var(--color-accent);
+  padding-left: 1.25em;
+  color: rgba(240, 244, 255, 0.65);
+  font-style: italic;
+}
+
+/* ── Reduced Motion ─────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

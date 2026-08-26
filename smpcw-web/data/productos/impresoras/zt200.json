@@ -1,0 +1,101 @@
+{
+  "id": "zt200",
+  "nombre": "Serie ZT200",
+  "modelos": ["ZT230", "ZT220"],
+  "categoria": "impresoras",
+  "subcategoria": "industrial",
+  "tagline": "Impresión industrial que se adapta a su presupuesto",
+  "descripcion_corta": "La puerta de entrada al nivel industrial de Zebra. Diseño compacto, mantenimiento sin herramientas y compatibilidad con versiones anteriores para reemplazar modelos Stripe y S4M.",
+  "descripcion_larga": "Las impresoras industriales más asequibles de Zebra incorporan comentarios de los clientes y aprendizajes de impresoras anteriores. Con Print DNA de Zebra, la Serie ZT200 ofrece configuración simple, operación intuitiva y servicio y mantenimiento sencillos. Ideal para entornos comerciales e industriales ligeros que requieren confiabilidad real con un diseño compacto que ahorra espacio.",
+  "caracteristicas_clave": [
+    "Diseño compacto — ocupa menos espacio que la S4M predecesora",
+    "Puerta de doble pliegue: solo requiere 102 mm / 4 in de espacio de apertura",
+    "Carga lateral simplificada con rutas codificadas por color",
+    "Reemplazo ideal para modelos Stripe y S4M de generaciones anteriores",
+    "Mantenimiento sin herramientas para platina y cabezal de impresión",
+    "ZT230: carcasa completamente metálica con LCD gráfico multilingüe",
+    "ZT220: carcasa de polímero de alto impacto con interfaz de 3 botones",
+    "Retrocompatible con EPL, ZPL y lenguajes de la competencia",
+    "Certificación ENERGY STAR",
+    "ZebraDesigner Essentials incluido gratuitamente"
+  ],
+  "especificaciones": {
+    "sistema_operativo": "Link-OS®",
+    "resolucion": "203 ppp / 300 ppp (opcional)",
+    "memoria": "128 MB SDRAM · 128 MB Flash lineal integrada",
+    "velocidad_maxima": "6 ips / 152 mm por segundo",
+    "ancho_maximo_impresion": "104 mm / 4.09 in",
+    "longitud_impresion": {
+      "203ppp": "157 in / 3988 mm",
+      "300ppp": "73 in / 1854 mm"
+    },
+    "sensores_material": "Transmisivos y reflexivos",
+    "material": {
+      "longitud_maxima_etiqueta": "114 mm / 4.50 in",
+      "rollo_maximo_externo": "203 mm diámetro externo en núcleo de 76 mm",
+      "rollo_alternativo": "152 mm diámetro externo en núcleo de 25 mm",
+      "grosor": "0.076 mm a 0.25 mm",
+      "tipos": "Continuo, troquelado, muesca, marcas negras"
+    },
+    "cinta_transferencia_termica": {
+      "longitud_ZT220": "450 m / 1476 pies",
+      "longitud_ZT230": "450 m / 1476 pies",
+      "ancho": "40 mm a 110 mm / 1.57 in a 4.33 in",
+      "nucleo": "25.4 mm / 1.0 in"
+    },
+    "conectividad": "USB 2.0 · RS-232 · Ethernet 10/100 (interno o externo) · Wi-Fi 802.11a/b/g/n (opcional) · Paralelo Centronics (interno)",
+    "temperatura_operacion": {
+      "transferencia_termica": "5°C a 40°C / 40°F a 105°F",
+      "termica_directa": "0°C a 40°C / 32°F a 105°F"
+    },
+    "temperatura_almacenamiento": "-40°C a 60°C / -40°F a 140°F",
+    "humedad_operacion": "20% a 85% sin condensación",
+    "humedad_almacenamiento": "5% a 85% sin condensación",
+    "especificaciones_electricas": "100-240 VCA autodetectable (PFC) · 47-63 Hz · ENERGY STAR",
+    "dimensiones": {
+      "ZT230_cerrada": "432 × 242 × 277 mm · 9.1 kg / 20 lb",
+      "ZT220_cerrada": "432 × 239 × 280 mm · 7.8 kg / 17 lb"
+    },
+    "modelos_detalle": {
+      "ZT230": "Carcasa metálica · LCD gráfico multilingüe con teclado de funciones completas · reemplazo de S4M",
+      "ZT220": "Carcasa de polímero de alto impacto · interfaz de usuario sencilla de 3 botones · más asequible"
+    },
+    "firmware": "ZPL · ZPL II · ZBI 2.0 · EPL · EPL2 · XML",
+    "homologaciones": "IEC 60950 · EN 55022 Clase B · EN 55024 · EN 61000-3-2 · CE · FCC · NOM · BSMI · KCC · SABS",
+    "garantia": "1 año estándar"
+  },
+  "opciones_accesorios": {
+    "manipulacion_materiales": [
+      "Despegado pasivo de montaje frontal sin eje para bobinado",
+      "Despegado pasivo con eje para bobinado del soporte (solo fábrica)",
+      "Cortador de guillotina de montaje frontal"
+    ],
+    "reloj_tiempo_real": "RTC incluido",
+    "teclado": "ZKDU para aplicaciones de impresión independientes"
+  },
+  "mercados_aplicaciones": {
+    "manufactura": ["Trabajo en curso", "Identificación de productos/números de serie", "Etiquetado en empaques", "Etiquetado de recepción/archivado"],
+    "transporte_logistica": ["Selección/empaque de pedidos", "Envío/recepción", "Despacho directo", "Etiquetado para cumplimiento"],
+    "retail": ["Etiquetado de estanterías", "Envío", "Devoluciones", "Etiquetas de artículos"],
+    "gobierno": ["Seguimiento de activos", "Etiquetado para logística", "Almacenamiento"],
+    "instalaciones": ["Pedidos", "Etiquetado de muestras", "Seguimiento de activos", "Etiquetado de unidad de uso"]
+  },
+  "imagen_producto": "/IMG/03_Printers/ZT200/ZT230.png",
+  "imagenes_adicionales": [
+    "/IMG/03_Printers/ZT200/ZT230-1.png",
+    "/IMG/03_Printers/ZT200/ZT230-2.png",
+    "/IMG/03_Printers/ZT200/ZT230-3.png",
+    "/IMG/03_Printers/ZT200/ZT230-4.png",
+    "/IMG/03_Printers/ZT200/ZT230-5.jpg",
+    "/IMG/03_Printers/ZT200/ZT230-6.jpg",
+    "/IMG/03_Printers/ZT200/ZT230-7.jpg"
+
+  ],
+  "pdf_path": "/pdf_zebra/hoja-de-especificaciones-de-las-impresoras-industriales-serie-zt200.pdf",
+  "pdf_disponible": true,
+  "contacto_smpc": {
+    "telefono": "5517834605",
+    "email": "ventas@mainservicepc.com",
+    "web": "https://mainservicepc.com"
+  }
+}

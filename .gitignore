@@ -1,0 +1,41 @@
+# Dependencias
+node_modules/
+
+# Builds
+dist/
+.next/
+
+# Variables de entorno (nunca al repo)
+.env
+.env.local
+.env*.local
+
+# Assets pesados (se transfieren manualmente a la VPS)
+IMG/
+smpcw-web/public/IMG/
+smpcw-web/public/pdf_zebra/
+
+# Uploads generados en runtime
+smpcw-api/uploads/
+
+# Claude
+.claude/
+
+# Windows
+Thumbs.db
+desktop.ini
+*.lnk
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Prisma
+smpcw-api/prisma/dev.db
+smpcw-api/prisma/dev.db-journal
+
+smpcw-web/public/pdf_zebra.zip
+*.zip

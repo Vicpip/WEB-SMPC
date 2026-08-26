@@ -1,0 +1,99 @@
+{
+  "id": "ds4600",
+  "nombre": "Serie DS4600",
+  "modelos": ["DS4608-SR", "DS4608-DL", "DS4608-HD", "DS4608-HL"],
+  "categoria": "scanners",
+  "subcategoria": "retail",
+  "serie": "DS4600",
+  "tagline": "El escáner versátil que brinda más ventajas a sus operaciones de comercio minorista",
+  "descripcion_corta": "Escáner versátil para retail con alternancia instantánea entre mano y manos libres. Captura 1D, 2D, DotCode, OCR, licencias de conducir y documentos. Caídas desde 6 ft (1.8m) · IP52 · garantía 5 años.",
+  "descripcion_larga": "La Series DS4600 ofrece la versatilidad y el rendimiento de escaneo necesarios para agilizar las transacciones y hacer que las filas de toda la tienda fluyan sin problemas. Hay un modelo para cada necesidad: artículos grandes en carritos, licencias de conducir en devoluciones, cupones móviles en cajas y pequeños códigos de barras en joyería. La eficiencia optimizada acorta las filas e incentiva a los clientes a volver.",
+  "caracteristicas_clave": [
+    "Alternancia instantánea entre escaneo de mano y manos libres sin modificar ajustes",
+    "Tecnología PRZM Intelligent Imaging para captura en condiciones más difíciles",
+    "Microprocesador 800 MHz · sensor megapíxeles · diseño de motor posterior patentado",
+    "Captura 1D · 2D · DotCode · Datamatrix líneas punteadas · OCR · Digimarc",
+    "DS4608-SR: UPC a 28 pulgadas de distancia para escanear sin abandonar la caja",
+    "DS4608-HD/HL: captura documentos de página completa con Intelligent Document Capture",
+    "Captura de licencias de conducir para verificación de edad y formularios de fidelización",
+    "Multi-Code Data Formatting (MDF) — múltiples códigos con una sola pulsación",
+    "Preferred Symbol — muestra solo el código de barras preferido",
+    "Desactivación de EAS opcional (DS4608-HD/HL) — Checkpoint y Sensormatic",
+    "IP52 · caídas desde 6 ft/1.8m · 2000 golpes desde 1.5 ft/0.5m",
+    "Garantía de 5 años — la más larga en su clase"
+  ],
+  "especificaciones": {
+    "fisico": {
+      "dimensiones": "16.5 × 6.7 × 9.8 cm / 6.5 × 2.6 × 3.9 in",
+      "peso": "161.9g / 5.7 oz",
+      "color": "Blanco nova · Negro crepúsculo"
+    },
+    "rendimiento": {
+      "fuente_luz": "LED ámbar circular de 617 nm",
+      "iluminacion": "2 LEDs rojos de 660 nm",
+      "campo_visual": "36.1° H × 22.6° V nominal",
+      "sensor": "1280 × 800 píxeles",
+      "contraste_minimo": "15%",
+      "tolerancias": "Horizontal ±60° · Inclinación ±60° · Rotación 0° a 360°"
+    },
+    "imagenes": {
+      "formatos": "Bitmap · JPEG · TIFF",
+      "calidad_documento_A4": "96 PPP (DS4608-SR)"
+    },
+    "alimentacion": {
+      "host": "4.5 a 5.5 V CC",
+      "corriente_operacion": "340 mA típico",
+      "corriente_espera": "150 mA típico"
+    },
+    "interfaces_host": "USB · RS232 · TGCS (IBM) 46XX vía RS485",
+    "compatibilidad_teclados": "Más de 90 teclados internacionales",
+    "proteccion_articulos": "Compatible con EAS Checkpoint y Sensormatic (DS4608-HD/HL)",
+    "ambiente": {
+      "temperatura_operacion": "0°C a 50°C / 32°F a 122°F",
+      "temperatura_almacenamiento": "-40°C a 70°C / -40°F a 158°F",
+      "humedad": "5% a 95% sin condensación",
+      "caidas": "6 ft / 1.8m sobre concreto",
+      "golpes": "2000 golpes desde 1.5 ft / 0.5m",
+      "sellado": "IP52",
+      "esd": "+/-15 kV descarga de aire · +/-8 kV descarga directa · +/-8 kV indirecta"
+    },
+    "simbologias": {
+      "1D": "Code 39 · Code 128 · Code 93 · Codabar/NW7 · Code 11 · MSI Plessey · UPC/EAN · I 2 of 5 · Korean 3 of 5 · GS1 DataBar · Base 32 (farmacéutico italiano)",
+      "2D": "PDF417 · Micro PDF417 · códigos compuestos · TLC-39 · Aztec · DataMatrix · MaxiCode · QR Code · Micro QR · Han Xin · códigos postales · SecurPharm · DotCode · DataMatrix con líneas punteadas",
+      "ocr": "OCR-A · OCR-B · MICR · divisa estadounidense",
+      "digimarc": "Tecnología de marca de agua digital"
+    },
+    "rangos_DS4608_SR": {
+      "Code_39_3mil": "5.6 cm a 13.7 cm / 2.2 a 5.4 in",
+      "Code_39_20mil": "0 cm a 111.8 cm / 0 a 44 in",
+      "UPC_13mil_100pct": "0 cm a 71.1 cm / 0 a 28 in",
+      "Datamatrix_10mil": "2.5 cm a 29.2 cm / 1.0 a 11.5 in"
+    },
+    "rangos_DS4608_HD_HL": {
+      "Code_39_3mil": "3.3 cm a 15.2 cm / 1.3 a 6 in",
+      "Code_39_20mil": "1.5 cm a 73.7 cm / 0.6 a 29 in",
+      "UPC_13mil_100pct": "0 cm a 45.7 cm / 0 a 18 in",
+      "Datamatrix_10mil": "0.5 cm a 24.1 cm / 0.2 a 9.5 in"
+    },
+    "garantia": "5 años estándar"
+  },
+  "modelos_descripcion": {
+    "DS4608-SR": "Alcance estándar · UPC a 28 pulgadas · para cajas de checkout estándar",
+    "DS4608-DL": "Con captura de licencias de conducir y documentos de página completa",
+    "DS4608-HD": "Alta densidad · para joyería y artículos con códigos pequeños",
+    "DS4608-HL": "Alta densidad + licencias de conducir + desactivación EAS"
+  },
+  "datacapture_dna": ["PRZM Intelligent Imaging", "123Scan", "Intelligent Document Capture", "Multi-Code Data Formatting", "Preferred Symbol", "Remote Diagnostics", "Remote Management", "Scanner Control Applications", "Software Development Kit (SDK)"],
+  "mercados_aplicaciones": {
+    "retail": ["Escaneo en caja", "Escaneo móvil/cupones/fidelización", "Análisis de licencias de conducir", "Verificación fiscal de cigarrillos y alcohol", "EAS en caja", "OCR/lectura de pasaportes", "Recepción e inventario", "Ventanillas de comida para llevar"],
+    "organizaciones": ["Billetaje de eventos", "Control de ingreso"]
+  },
+  "imagen_producto": "/IMG/05_Scanners/DS4678_Series/ds4678-manufacturing-electronics.webp",
+  "pdf_path": "/pdf_zebra/hoja-de-especificaciones-de-la-series-ds4600-para-comercios-minoristas.pdf",
+  "pdf_disponible": true,
+  "contacto_smpc": {
+    "telefono": "5517834605",
+    "email": "ventas@mainservicepc.com",
+    "web": "https://mainservicepc.com"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "tc22r",
+  "nombre": "TC22R",
+  "modelos": ["TC22R Wi-Fi", "TC27R Wi-Fi + WWAN"],
+  "categoria": "rfid",
+  "subcategoria": "handheld-rfid",
+  "tagline": "Lector RFID de mano integrado — seguimiento de activos fácilmente con diseño liviano y completamente táctil",
+  "descripcion_corta": "Terminal móvil Android con lector RFID UHF integrado de alto desempeño. Hasta 1300 etiquetas/segundo, alcance de 12.2m, Wi-Fi 6E, Bluetooth 5.2 y batería 7000 mAh para turno completo.",
+  "descripcion_larga": "En un mercado cada vez más competitivo, tiene que anticiparse con un seguimiento de activos sencillo, intuitivo y eficiente. El TC22R ofrece un diseño integrado, liviano y completamente táctil que ayuda a sus empleados a hacer un seguimiento de los activos y del inventario para períodos extensos con menos fatiga. Capture datos en menos tiempo y con menos esfuerzo con velocidades de lectura de hasta 1300 etiquetas por segundo en un factor de forma todo en uno.",
+  "caracteristicas_clave": [
+    "Hasta 1300 etiquetas RFID por segundo — líder de velocidad en su clase",
+    "Alcance de lectura RFID nominal: 40 ft / 12.2m con antena integrada 4 dBi",
+    "Wi-Fi 6E (802.11ax) con 2x2 MU-MIMO — conexión de última generación",
+    "Pantalla Full HD+ 6.0\" · 450 nits · retroiluminación LED · panel táctil con guantes",
+    "Batería 7000 mAh PowerPrecision+ con métricas en tiempo real",
+    "NFC integrado para pagos sin contacto y emparejamiento POS",
+    "Bluetooth 5.2 para conectividad con periféricos",
+    "Motor de escaneo 1D/2D SE4710 para captura de códigos de barras",
+    "IP65 · caídas 5 ft (1.5m) · 500 ciclos de golpes (1000 caídas a 0.5m)",
+    "Disparador de triple función: RFID + barcode + función programable",
+    "Solución Android completamente integrada compatible con MDM convencionales",
+    "Más de 300 patentes de tecnología RFID de Zebra"
+  ],
+  "especificaciones": {
+    "cpu": "6 núcleos · 2.1 GHz",
+    "memoria": "6 GB RAM / 64 GB Flash",
+    "pantalla": {
+      "tamaño": "6.0 pulgadas",
+      "resolucion": "1080 × 2160 Full HD+",
+      "tipo": "Color con retroiluminación LED",
+      "brillo": "450 nits",
+      "tactil": "Panel táctil capacitivo multimodo con dedo o guantes finos"
+    },
+    "sistema_operativo": "Android · ver versiones compatibles en zebra.com/android-versions",
+    "rfid": {
+      "normas_compatibles": "EPC Clase 1 Gen 2 · EPC Gen 2 V2",
+      "motor": "Tecnología de radio privada de Zebra",
+      "velocidad_maxima": "Hasta 1300 etiquetas por segundo",
+      "alcance_nominal": "40 ft / 12.2m (antena integrada)",
+      "antena_integrada": "4 dBi",
+      "frecuencias": {
+        "eeuu": "902-928 MHz · 0-36 dBm (EIRP)",
+        "ue": "865-868 MHz · 0-33 dBm (ERP) · 916.3, 917.5 y 918.7 MHz · 0-36 dBm (ERP)",
+        "japon": "916-921 MHz (con LBT) · 0-36 dBm (EIRP)"
+      }
+    },
+    "escaneo": {
+      "motor": "1D/2D SE4710",
+      "descripcion": "Motor estándar para captura de códigos de barras 1D y 2D"
+    },
+    "camara": {
+      "trasera": "16 MP orientada hacia adelante · cámara frontal 5 MP"
+    },
+    "nfc": "NFC ISO 14443 tipos A y B · tarjetas Mifare · FeliCa · ISO 15693 · NFC Forum 2-4-5 · emulación de tarjeta host · pagos sin contacto",
+    "wifi": {
+      "estandar": "IEEE 802.11a/b/g/n/ac/d/h/i/r/k/v/w/mc/ax · Wi-Fi 6E (802.11ax)",
+      "tecnologia": "2x2 MU-MIMO · doble banda simultánea",
+      "certificaciones": "Wi-Fi Certified · Wi-Fi 6 · IPv4 · IPv6",
+      "velocidades": {
+        "6GHz_802_11ax": "Hasta 2402 Mbps",
+        "5GHz": "Hasta 2402 Mbps",
+        "24GHz": "Hasta 286.8 Mbps"
+      },
+      "roaming": "PMKID · Cisco CCKM · 802.11r · OKC"
+    },
+    "bluetooth": "Clase 2 · Bluetooth v5.2",
+    "conexiones_red": "WLAN · WPAN (TC27R: también WWAN)",
+    "bateria": {
+      "capacidad": "7000 mAh Li-Ion PowerPrecision+",
+      "caracteristicas": "Métricas en tiempo real · desmontaje rápido · recargable · el mismo usuario puede cambiarla"
+    },
+    "puertos": "USB 3.1 tipo C (inferior) de alta velocidad (host y cliente)",
+    "botones": "Botón programable para barcode (predeterminado) · PTT u otro uso · volumen · encendido",
+    "entradas_usuario": "Disparador de triple función programable",
+    "notificaciones": "Tono audible · vibración · LED de decodificación · LED de estado de batería",
+    "teclado": "En pantalla",
+    "resistencia_caidas": "Múltiples caídas desde 5 ft / 1.5m sobre concreto",
+    "resistencia_golpes": "500 ciclos (1000 caídas desde 1.6 ft / 0.5m) a temperatura ambiente",
+    "sellado": "IP65",
+    "humedad": "5% a 95% sin condensación",
+    "esd": "±15 kV descarga de aire · ±8 kV descarga directa",
+    "temperatura_operacion": "-10°C a +50°C / 14°F a 122°F",
+    "temperatura_almacenamiento": "-40°C a +70°C / -40°F a 158°F",
+    "seguridad_wifi": "WEP · WPA/WPA2 Personal (TKIP y AES) · WPA3 Personal (SAE) · WPA/WPA2 Enterprise · WPA3 Enterprise · EAP-TTLS · EAP-TLS · PEAPv0 · PEAPv1 · LEAP · EAP-PWD · WPA3 Enterprise 192 bits (GCMP256) · EAP-TLS",
+    "certificaciones_wifi": "Wi-Fi CERTIFIED n · Wi-Fi CERTIFIED ac · Wi-Fi CERTIFIED 6 (Wi-Fi 6E) · WPA2/WPA3 Personal y Enterprise · WMM · WMM-Power Save · WMM-Admission Control · Voice-Enterprise · Wi-Fi Direct · Wi-Fi Agile Multiband · Passpoint",
+    "cumplimiento_normativo": {
+      "seguridad_electrica": "IEC 62368-1 · UL 62368-1 · CAN/CSA-C22.2",
+      "rfi_emi_emc": "FCC Parte 15 Subparte B Clase B · ICES 003 Clase B · EN 301 489-1 · EN 301 489-3 · EN 55035 · EN 55032 Clase B · EN 60601-1-2",
+      "rfid": "EU EN 302 208 · FCC Parte 15 Subparte C · RSS-247"
+    },
+    "dimensiones": "14.5 × 8.4 × 17.7 cm / 5.7 × 3.3 × 6.96 in",
+    "peso": "569g / 20.07 oz",
+    "garantia": "1 año estándar"
+  },
+  "mercados_aplicaciones": {
+    "retail_hoteleria": ["Recuento cíclico del inventario", "POS móvil/reducción de filas", "Búsqueda de artículos"],
+    "manufactura_ligera": ["Seguimiento de productos y componentes", "Trabajo en curso (WIP)"],
+    "gobierno": ["Seguimiento de bienes", "Gestión de documentos"],
+    "transporte_logistica": ["Recuento cíclico del inventario", "Verificación de carga", "Verificación de productos entrantes/salientes"]
+  },
+  "imagen_producto": "/IMG/01_RFID/tc22r-front-left.webp",
+  "imagenes_adicionales": [
+    "/IMG/01_RFID/tc22r-photography-product-front-right-facing-no-shadow.webp",
+    "/IMG/01_RFID/tc22r-photography-product-back-right-facing-no-shadow.webp",
+    "/IMG/01_RFID/tc22r-photography-product-front-top-facing-no-shadow.webp",
+    "/IMG/01_RFID/tc22r-photography-product-left-view-no-shadow.webp"
+  ],
+  "video": "01_RFID/tc22r-integrated-handheld-rfid-reader-video-es-es.mp4",
+  "nota_imagenes": "Las imágenes .tif deben convertirse a .webp antes de usar en la web",
+  "videos": [
+    {
+      "url": "/IMG/01_RFID/tc22r-integrated-handheld-rfid-reader-video-es-es.mp4",
+      "titulo": "TC22R — Lector RFID de mano integrado"
+    }
+  ],
+  "pdf_path": "/pdf_zebra/hoja-de-especificaciones-de-lector-de-rfid-de-mano-integrado-tc22r.pdf",
+  "pdf_disponible": true,
+  "contacto_smpc": {
+    "telefono": "5517834605",
+    "email": "ventas@mainservicepc.com",
+    "web": "https://mainservicepc.com"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "sp72",
+  "nombre": "Serie SP72",
+  "modelos": ["SP7201 (SP72-V)", "SP7201 (SP72-H)", "SP7208 (SP72-V con cámara)", "SP7208 (SP72-H)"],
+  "categoria": "scanners",
+  "subcategoria": "retail-pos",
+  "serie": "SP72",
+  "tagline": "Simplifique su experiencia de pago y mejore sus resultados con escaneo de alto rendimiento para mostradores",
+  "descripcion_corta": "Escáner de un solo plano para POS y autocobro. Disponible en vertical (SP72-V) para mostrador y kioscos, y horizontal (SP72-H) para mostrador empotrado. Con cámara a color 2.3 MP opcional para prevención de pérdidas. IP52 · garantía 3 años.",
+  "descripcion_larga": "Una larga espera en la fila de pago es lo último que quiere el cliente. Los Escáneres Serie SP72 tienen todo lo que se necesita para elevar la experiencia de pago en tiendas detallistas, especializadas, de conveniencia y farmacias. Disponible en formato horizontal y vertical, la Serie SP72 se adapta a sus necesidades; es ideal para comercios minoristas que necesitan el desempeño de un escáner multi planos pero prefieren un tamaño compacto, instalación sencilla y el valor de un escáner de un solo plano.",
+  "caracteristicas_clave": [
+    "Primer escáner de un panel con cámara a color 2.3 MP (SP7208-V) para reconocimiento de imágenes",
+    "Tecnología PRZM Intelligent Imaging — sensor de 2.3 megapíxeles",
+    "Hasta 120 in/305 cm por segundo en modo manos libres optimizado",
+    "Captura 1D · 2D · Digimarc® · en papel y móviles · mal impresos y desteñidos",
+    "Iluminación atenuada para escanear código reflectivos sin molestia visual",
+    "LED con orientación hacia arriba para confirmación visible por cámaras de seguridad",
+    "Compatible con EAS Checkpoint y Sensormatic (opcional) para prevención de pérdidas",
+    "Puerto auxiliar para escáner de mano (SP7208) para artículos pesados o grandes",
+    "IoT Connector para recopilación de datos en tiempo real vía Internet de las cosas",
+    "Alertas de eventos sin decodificación para reducir pérdidas",
+    "Identificadores de etiquetas seleccionables para convertir tipos de código",
+    "IP52 · garantía estándar de 3 años"
+  ],
+  "especificaciones": {
+    "fisico": {
+      "dimensiones_SP72V": "13.7 × 15.2 × 8.4 cm / 5.4 × 6.0 × 3.3 in",
+      "dimensiones_SP72H": "15.2 × 15.2 × 8.6 cm / 6.0 × 6.0 × 3.4 in",
+      "peso_SP72V": "577g / 20.3 oz (602g / 21.2 oz con cámara a color)",
+      "peso_SP72H": "864g / 30.4 oz (vidrio Sapphire) · 834g / 29.4 oz (DLC)",
+      "color": "Negro medianoche",
+      "vidrio_SP72H": "Sapphire · Diamond-Like Coating (DLC)"
+    },
+    "rendimiento": {
+      "velocidad_manos_libres": "Hasta 120 in/305 cm por segundo para UPC de 13 mil en modo optimizado",
+      "resolucion": "2.3 megapíxeles (1920 × 1200 píxeles)",
+      "iluminacion": "4 LEDs de color rojo oscuro de 660 nm",
+      "campo_visual": "54° H × 35.5° V nominal",
+      "contraste_minimo": "15%",
+      "tolerancias": "Horizontal ±70° · Inclinación +80°/-60° · Rotación 0° a 360°"
+    },
+    "camara_sp7208_v": {
+      "resolucion": "2.3 megapíxeles (1920 × 1200 píxeles)",
+      "iluminacion": "4 LEDs rojo oscuro 660 nm + 2 LEDs blanco cálido 2700 K",
+      "campo_visual_camara": "129° H × 75.9° V nominal",
+      "formato": "Mapa de bits · JPEG · RAW",
+      "interfaz": "USB 3 tipo C estándar"
+    },
+    "puertos": {
+      "SP7201": "Host (RJ45 10 pines) · EAS opcional (RJ45 10 pines)",
+      "SP7208_V": "Host (RJ45 10 pines) · Escáner AUX (USB-A) · Alimentación AUX · EAS opcional (RJ45) · Cámara a color opcional (USB-C)",
+      "SP7208_H": "Host (RJ45 10 pines) · Escáner AUX (USB-A) · Alimentación AUX · EAS opcional (RJ45) · Altavoz externo"
+    },
+    "interfaces_host": "USB · RS232 · Interfaz de teclado · TGCS (IBM) 46XX vía RS485",
+    "compatibilidad_teclados": "Más de 90 teclados internacionales",
+    "proteccion_articulos": "Compatible con EAS Checkpoint y Sensormatic (opcional)",
+    "alimentacion": {
+      "host": "4.7 a 5.2 V CC",
+      "externa": "11 a 13 V CC"
+    },
+    "ambiente": {
+      "temperatura_operacion": "0°C a 50°C / 32°F a 122°F",
+      "temperatura_almacenamiento": "-40°C a 70°C / -40°F a 158°F",
+      "humedad": "20% a 95% sin condensación",
+      "sellado": "IP52",
+      "esd": "+/-15 kV descarga de aire · +/-25 kV descarga directa · +/-8 kV indirecta"
+    },
+    "simbologias": {
+      "1D": "Todos los principales códigos 1D incluyendo Code 39 · Code 128 · Code 93 · Codabar/NW7 · Code 11 · MSI Plessey · UPC/EAN · I 2 of 5 · Korean 3 of 5 · GS1 DataBar · Base 32",
+      "2D": "Todos los principales códigos 2D incluyendo PDF417 · Micro PDF417 · códigos compuestos · TLC-39 · Aztec · DataMatrix · MaxiCode · QR Code · Micro QR · Han Xin · códigos postales · SecurPharm",
+      "digimarc": "Códigos de barras Digimarc",
+      "resolucion_minima": "Code 39: 3.0 mil · Code 128: 3.0 mil · Data Matrix: 5.0 mil · QR Code: 5.0 mil"
+    },
+    "rangos_decodificacion": {
+      "SP72V_Code39_3mil": "0 cm a 9.7 cm / 0 a 3.8 in",
+      "SP72V_Code128_15mil": "0 cm a 22.9 cm / 0 a 9.0 in",
+      "SP72V_UPCA_13mil_100pct": "0 cm a 21.8 cm / 0 a 8.6 in",
+      "SP72V_DataMatrix_5mil": "0.5 cm a 6.5 cm / 0.2 a 2.6 in",
+      "SP72H_Code39_3mil": "0 cm a 7.3 cm / 0 a 2.9 in",
+      "SP72H_UPCA_13mil_100pct": "0 cm a 18.2 cm / 0 a 7.2 in"
+    },
+    "garantia": "3 años estándar"
+  },
+  "modelos_descripcion": {
+    "SP7201_V": "Vertical compacto para mostrador y kioscos de autocobro — funciones esenciales POS",
+    "SP7201_H": "Horizontal empotrado para mostrador — reemplazo de instalaciones heredadas",
+    "SP7208_V": "Vertical con cámara a color 2.3 MP para reconocimiento de imágenes y prevención de pérdidas",
+    "SP7208_H": "Horizontal con escáner AUX y altavoz externo para tiendas de alto volumen"
+  },
+  "accesorios": {
+    "SP72_V": "Soporte para montaje en mesa · Soporte para montaje en altura",
+    "SP72_H": "Plato de vidrio Diamond-Like Coated · Plato de vidrio Sapphire"
+  },
+  "datacapture_dna": ["123Scan", "Advanced Data Formatting", "IoT Connector", "Label Parse+", "Multi-Code Data Formatting", "Preferred Symbol", "PRZM Intelligent Imaging", "Remote Diagnostics", "Remote Management", "Scanner Control Application", "ScanSpeed Analytics", "Software Development Kit (SDK)", "UDI Scan+"],
+  "mercados_aplicaciones": {
+    "retail": ["Tienda en general", "Supermercados/hipermercados", "Tiendas especializadas", "Farmacias", "Tiendas de autoservicio"],
+    "aplicaciones": ["Punto de venta con persona o autopago", "Códigos de barras impresos y móviles", "Análisis de licencias de conducir (NA)", "EAS", "Reconocimiento de imágenes / prevención de pérdidas"]
+  },
+  "imagen_producto": "/IMG/05_Scanners/SP72_Series/retail-photography-application-sp72h-grocery-checkout-in-counter-jar-closeup-5x4-3600.jpg",
+  "imagenes_adicionales": [
+    "/IMG/09_Industries/retail/retail-photography-website-sp72v-grocery-self-checkout-on-counter-limes-5x4-3600.jpg"
+  ],
+  "pdf_path": "/pdf_zebra/escáner-de-un-plano-de-la-serie-sp72.pdf",
+  "pdf_disponible": true,
+  "contacto_smpc": {
+    "telefono": "5517834605",
+    "email": "ventas@mainservicepc.com",
+    "web": "https://mainservicepc.com"
+  }
+}

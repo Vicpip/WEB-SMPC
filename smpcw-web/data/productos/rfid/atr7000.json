@@ -1,0 +1,77 @@
+{
+  "id": "atr7000",
+  "nombre": "ATR7000 Overhead RFID Reader",
+  "modelos": ["ATR7000-P2100A0-US"],
+  "categoria": "rfid",
+  "subcategoria": "lectores-fijos",
+  "tagline": "Redefine la eficiencia operativa con rendimiento, visibilidad y valor superiores",
+  "descripcion_corta": "El lector RFID aéreo de Zebra con tecnología de dirección de haz exclusiva para visibilidad en tiempo real de la ubicación exacta de todos sus activos etiquetados — inventario, montacargas, equipos y personal.",
+  "descripcion_larga": "Su negocio depende de datos precisos y actualizados al minuto. Cuanto más sepa sobre la posición y los movimientos de su inventario y activos, mejor podrá planificar, optimizando la eficiencia operativa y la productividad mientras minimiza el tedioso escaneo manual propenso a errores. El ATR7000 ofrece visibilidad sin precedentes sobre la ubicación de artículos con etiquetas RFID, y su función de direccionalidad avanzada permite que un solo ATR7000 rastree el movimiento de etiquetas RFID a través de cuatro o seis zonas designadas, como vías principales o puntos de transición.",
+  "imagen_producto": "/IMG/01_RFID/atr7000-warehouse-internal-checkpoint-chokepoint-photography-lifestyle.jpg",
+  "imagenes_adicionales": [
+    "/IMG/01_RFID/atr7000-rtls-reader-photography-lifestyle-six-zone.png",
+    "/IMG/01_RFID/atr7000-single-dock-door-installation-photography-lifestyle.jpg",
+    "/IMG/01_RFID/atr7000-warehouse-internal-checkpoint-chokepoint-photography-lifestyle.jpg"
+  ],
+  "pdf_path": "/pdf_zebra/atr7000-spec-sheet-en-us.pdf",
+  "pdf_disponible": true,
+  "caracteristicas_clave": [
+    "RFID avanzado exclusivo de Zebra: arquitectura paralela multi-transmisión y recepción con formación de haz digital y antena de array de amplio ángulo",
+    "Mayor cobertura con menos lectores: cubre el doble del área de lectores competidores típicos con patrones de cobertura circulares y lineales",
+    "Precisión de ubicación puntual: dirige y procesa cientos de haces simultáneamente con precisión de ubicación generalmente mejor a 2 pies (0.6 metros)",
+    "Direccionalidad avanzada multi-zona: un solo ATR7000 rastrea transiciones de etiquetas RFID a través de 4 o 6 zonas de reporte",
+    "Rastreo en tiempo real — ubicación, movimiento y dirección: visibilidad completa de activos estáticos o en movimiento a máxima velocidad",
+    "Hasta 10 veces el rendimiento de lectores competidores"
+  ],
+  "especificaciones": {
+    "Dimensiones": "Diámetro 19.0 pulg. / 482.6 mm, altura 6.34 pulg. / 161 mm",
+    "Peso": "11.1 lbs. / 5.03 kg",
+    "Indicador de estado": "LED multicolor (energía, estado)",
+    "Tipo de antena": "Array de fase dirigible",
+    "Protocolo de interfaz de aire": "EPCglobal UHF RFID Class 1 Gen2 / ISO 18000-63",
+    "Sensibilidad máxima de recepción": "-88 dBm",
+    "Rango de escaneo de haz": "Azimut 0–360°, Elevación 0–60°",
+    "Frecuencia UHF": "902–928 MHz (EE.UU. y Canadá)",
+    "Conectividad de red": "10/100 Base-T Ethernet (RJ45)",
+    "E/S de propósito general": "2 entradas, 3 salidas (Opto-aislado)",
+    "Temperatura de operación": "-4°F a +131°F / -20°C a +55°C",
+    "Temperatura de almacenamiento": "-40°F a +158°F / -40°C a +70°C",
+    "Humedad": "5–95% sin condensación",
+    "Sellado": "IEC IP51",
+    "ESD": "±15 KVdc descarga al aire; ±8 KVdc descarga directa/indirecta",
+    "Vibración": "MIL-STD-810F, 0.04 g²/Hz, Aleatorio (20 Hz a 2 kHz), 6G rms",
+    "Sistema operativo": "Linux",
+    "API estándar": "Host Application .NET, C y Java EMDK",
+    "Protocolos de gestión": "RM1.01 (XML sobre HTTP/HTTPS y SNMP); RDMP ISO 24791-3",
+    "Actualización de firmware": "Basada en web y remota",
+    "Servicios de red": "DHCP, HTTPS, FTPS, SFTP, SCP, SSH, HTTP, FTP, SNMP, NTP",
+    "Stack de red": "IPv4, IPv6",
+    "Seguridad": "Transport Layer Security v1.2, FIPS 140-2 Nivel 1",
+    "Protocolo de interfaz host": "LLRP v1.0.1",
+    "Montaje": "Montaje directo (poste) o VESA 75 / VESA 100",
+    "Fuentes de alimentación": "PoE+ (802.3at) o fuente AC-DC +24 Vdc, 3.25 A",
+    "Potencia máxima": "24 W",
+    "Potencia en reposo": "< 4 W",
+    "Precisión de ubicación CLAS": "2 pies / 0.6 m (R50) — 4 pies / 1.2 m (R95)",
+    "Seguridad (certificación)": "UL 60950-1; CSA C22.2 No. 60950-1",
+    "RF/EMI/EMC": "FCC Part 15, ICES-003 (Clase B)",
+    "Garantía": "1 año contra defectos de fabricación y materiales"
+  },
+  "mercados_aplicaciones": {
+    "manufactura": ["Automatización industrial", "Monitoreo de área"],
+    "almacenamiento": ["Puertas de muelle", "Monitoreo de áreas grandes", "Rastreo de activos"],
+    "transporte_logistica": ["Transporte y Logística", "Portal aéreo", "Áreas de entrada/salida"],
+    "ubicacion_tiempo_real": ["Ubicación, transición y dirección de artículos"]
+  },
+  "software_compatible": [
+    "Zebra CLAS (Configuration and Location Analytics Software) — licenciado",
+    "Zebra RFID Reader Management (Resonate)",
+    "IoT Connector",
+    "Zebra RFID API (.NET, C, Java EMDK)"
+  ],
+  "contacto_smpc": {
+    "telefono": "5517834605",
+    "email": "ventas@mainservicepc.com",
+    "web": "https://mainservicepc.com"
+  }
+}

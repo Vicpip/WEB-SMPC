@@ -1,0 +1,119 @@
+{
+  "id": "ds9900",
+  "nombre": "Serie DS9900",
+  "modelos": ["DS9908 (sin RFID)", "DS9908R (con RFID UHF)"],
+  "categoria": "scanners",
+  "subcategoria": "retail-pos",
+  "serie": "DS9900",
+  "tagline": "Impulse la productividad en el punto de venta con lo último en rendimiento y diseño",
+  "descripcion_corta": "Lector de imágenes híbrido de presentación para retail — escaneo de mano y manos libres en un solo dispositivo. 240 in/seg en modo manos libres, RFID UHF opcional (DS9908R), OCR y captura de documentos. Garantía 5 años.",
+  "descripcion_larga": "El exclusivo diseño híbrido del DS9900 brinda máxima flexibilidad y ofrece escaneo de mano y manos libres desde cero — no es un escáner de mano actualizado con una base. El acelerómetro y sensor táctil capacitivo con patente en trámite cambian al instante al modo de mano apenas el empleado toma el escáner. Sin componentes mecánicos que se desgasten. El modelo DS9908R añade lectura y escritura de etiquetas RFID UHF para cerrar el ciclo de RFID en el punto de venta.",
+  "caracteristicas_clave": [
+    "Diseño híbrido exclusivo — mano y manos libres sin componentes mecánicos",
+    "Acelerómetro + sensor táctil capacitivo — cambio instantáneo al tomar el escáner",
+    "240 in/610 cm por segundo en modo manos libres para UPC de 13 mil",
+    "Microprocesador 800 MHz + sensor megapíxeles + PRZM Intelligent Imaging",
+    "DS9908R: RFID UHF integrado — leer Y escribir etiquetas RFID sin modificar POS",
+    "Captura 1D · 2D · Digimarc · OCR · imágenes de documentos y cheques",
+    "Multi-Code Data Formatting (MDF) — múltiples códigos con una sola pulsación",
+    "ScanSpeed Analytics — identificar códigos defectuosos que retrasan operaciones",
+    "Preferred Symbol — muestra solo el código preferido para mayor eficiencia",
+    "EAS opcional — Checkpoint y Sensormatic para reducir pérdidas",
+    "Base ajustable integrada compacta para espacios reducidos",
+    "IP52 (DS9908) / IP42 (DS9908R) · Garantía de 5 años"
+  ],
+  "especificaciones": {
+    "fisico": {
+      "dimensiones_DS9908": "20.3 × 9.4 × 13.2 cm / 8.0 × 3.7 × 5.2 in",
+      "dimensiones_DS9908R": "20.3 × 9.9 × 14.6 cm / 8.0 × 3.9 × 5.75 in",
+      "peso_DS9908": "330g / 11.6 oz",
+      "peso_DS9908R": "420g / 14.8 oz",
+      "color": "Negro medianoche"
+    },
+    "rendimiento": {
+      "velocidad_manos_libres": "Hasta 240 in/610 cm por segundo para UPC de 13 mil en modo optimizado",
+      "fuente_luz": "LED ámbar circular de 617 nm",
+      "iluminacion": "2 LEDs rojos de 645 nm",
+      "campo_visual": "48° H × 30.6° V nominal",
+      "sensor": "1280 × 800 píxeles",
+      "contraste_minimo": "16%",
+      "tolerancias": "Horizontal ±60° · Inclinación ±60° · Rotación 0° a 360°"
+    },
+    "rfid_DS9908R": {
+      "normas": "EPC Clase 1 Gen2 · EPC Gen2 V2 · ISO-18000-63",
+      "motor": "Tecnología de radio privada de Zebra",
+      "alcance_nominal": "~18 in / ~45.7 cm",
+      "potencia_salida": "3 dBm a 22 dBm",
+      "frecuencias": {
+        "eeuu": "902-928 MHz",
+        "ue": "865-868 MHz",
+        "japon": "916-923 MHz"
+      },
+      "capacidades": "Leer Y escribir etiquetas RFID · software de conversión de datos incluido"
+    },
+    "imagenes": {
+      "formatos": "Bitmap · JPEG · TIFF",
+      "calidad_A4": "116 DPI en documento 8.3 × 11.7 in / 21 × 29.7 cm a 8.0 in/20.3 cm"
+    },
+    "alimentacion": {
+      "host": "4.5 a 5.5 V CC",
+      "corriente_DS9908_operacion": "321 mA típico",
+      "corriente_DS9908R_operacion": "400 mA típico",
+      "corriente_DS9908_espera": "70 mA típico",
+      "corriente_DS9908R_espera": "135 mA típico"
+    },
+    "interfaces_host": "USB · RS232 · Cuña de teclado · TGCS (IBM) 46XX vía RS485",
+    "compatibilidad_teclados": "Más de 90 teclados internacionales",
+    "proteccion_articulos": "Compatible con EAS en caja",
+    "ambiente": {
+      "temperatura_operacion": "0°C a 50°C / 32°F a 122°F",
+      "temperatura_almacenamiento": "-40°C a 70°C / -40°F a 158°F",
+      "humedad": "5% a 95% sin condensación",
+      "caidas": {
+        "DS9908": "5 ft/1.5m sobre concreto",
+        "DS9908R": "4 ft/1.2m sobre hormigón"
+      },
+      "golpes": "2000 golpes desde 1.5 ft / 0.5m",
+      "sellado": {
+        "DS9908": "IP52",
+        "DS9908R": "IP42"
+      },
+      "esd": "+/-15 kV descarga de aire · +/-8 kV descarga directa · +/-8 kV indirecta"
+    },
+    "simbologias": {
+      "1D": "Code 39 · Code 128 · Code 93 · Codabar/NW7 · Code 11 · MSI Plessey · UPC/EAN · I 2 of 5 · Korean 3 of 5 · GS1 DataBar · Base 32",
+      "2D": "PDF417 · Micro PDF417 · códigos compuestos · TLC-39 · Aztec · DataMatrix · MaxiCode · QR Code · Micro QR · Han Xin · códigos postales",
+      "ocr": "OCR-A · OCR-B · MICR · divisa estadounidense",
+      "digimarc": "Códigos de barras Digimarc",
+      "resolucion_minima": "Code 39: 3 mil · Code 128: 3 mil · Datamatrix: 6 mil · QR Code: 6 mil"
+    },
+    "rangos_DS9908_SR_mano": {
+      "Code_39_3mil": "2.8 cm a 7.6 cm / 1.1 a 3.0 in",
+      "Code_128_5mil": "2.5 cm a 18 cm / 1.0 a 7.1 in",
+      "UPC_13mil_100pct": "0 cm a 62.7 cm / 0 a 24.7 in",
+      "Datamatrix_10mil": "3.3 cm a 23.6 cm / 1.3 a 9.3 in"
+    },
+    "rangos_DS9908_SR_manos_libres": {
+      "Code_39_3mil": "2.8 cm a 7.6 cm / 1.1 a 3.0 in",
+      "Code_128_5mil": "2.0 cm a 6.4 cm / 0.8 a 2.5 in",
+      "UPC_13mil_100pct": "0 cm a 24.1 cm / 0 a 9.5 in",
+      "Datamatrix_10mil": "2.5 cm a 23.6 cm / 1.0 a 9.3 in"
+    },
+    "garantia": "5 años estándar"
+  },
+  "accesorios": "Soporte multimontaje",
+  "datacapture_dna": ["123Scan", "PRZM Intelligent Imaging", "Multi-Code Data Formatting", "Preferred Symbol", "ScanSpeed Analytics", "Remote Management", "SDK Symbol Scanner"],
+  "mercados_aplicaciones": {
+    "retail": ["Escaneo en caja", "Pagos móviles/cupones/fidelización", "Verificación de edad — licencias de conducir", "EAS en caja", "RFID — PDV y programación de etiquetas"],
+    "restaurantes": ["Escaneo en caja", "Verificación de edad", "Pagos móviles/cupones/fidelización"],
+    "autoservicio": ["Escaneo en caja", "Verificación de edad", "Pagos móviles/cupones/fidelización"]
+  },
+  "imagen_producto": "/IMG/05_Scanners/DS9900/ds9900-app-retail-general-scanner-mobile-hands-free-5x4-3600.jpg",
+  "pdf_path": "/pdf_zebra/hoja-de-especificaciones-del-lector-de-imágenes-híbrido-cableado-series-ds9900-para-comercio-minoris.pdf",
+  "pdf_disponible": true,
+  "contacto_smpc": {
+    "telefono": "5517834605",
+    "email": "ventas@mainservicepc.com",
+    "web": "https://mainservicepc.com"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "id": "tc701",
+  "nombre": "TC701",
+  "modelos": ["TC701 Wi-Fi", "TC701 5G"],
+  "categoria": "handhelds",
+  "subcategoria": "tc-series",
+  "serie": "TC7x",
+  "tagline": "Computadora móvil ultraresistente rediseñada para operaciones impulsadas por IA",
+  "descripcion_corta": "La computadora móvil de mano más resistente de Zebra. Caídas desde 12 pies (3.66m), pantalla AMOLED 6\" de 1500 nits, procesador Dragonwing Q-6690, Wi-Fi 7, Bluetooth 6, 5G y RFID UHF integrado de corto alcance.",
+  "descripcion_larga": "Empoderar las operaciones con IA impulsa la productividad, la eficiencia, la satisfacción del cliente y la rentabilidad a niveles excepcionales. La TC701 es el siguiente paso evolutivo de la serie TC7, construida específicamente para habilitar un alto rendimiento de IA en el dispositivo. Ofrece la tecnología de visualización más avanzada, la mayor memoria, las redes inalámbricas más rápidas y la mayoría de las opciones de captura de datos en cualquier dispositivo TC7.",
+  "caracteristicas_clave": [
+    "Procesador Qualcomm Dragonwing Q-6690 — hasta 300% más rápido que TC7 anteriores",
+    "Pantalla AMOLED 6\" Full HD+ · 1500 nits · Gorilla Glass Victus · tasa de actualización adaptiva",
+    "Caídas hasta 12 pies (3.66m) a temperatura ambiente · 8 pies (-20°C a +50°C)",
+    "3500 impactos desde 3.3 pies (1m) — 75% más resistente que otros TC7",
+    "Wi-Fi 7 tribanda (2.4+5+6 GHz) + Bluetooth 6.0 + 5G con Dual SIM/eSIM",
+    "RFID UHF integrado de corto alcance — más de 200 etiquetas/seg a hasta 2m",
+    "Cámara trasera 50 MP con autofoco PDAF · cámara ultra gran angular 13 MP opcional",
+    "Escáner AC670 hasta 30m · SR560 y SR500 para uso intensivo",
+    "Sensor Time-of-Flight (iTOF) para datos 3D de profundidad y volumen",
+    "Batería 5000 mAh estándar · 7240 mAh extendida · carga rápida 0-70% en 45 minutos",
+    "IP68 + IP65 · prueba de golpe térmico para cambios extremos de temperatura",
+    "Android Strongbox + Secure Element + FIPS 140-2 + LifeGuard for Android"
+  ],
+  "especificaciones": {
+    "cpu": "Qualcomm® Dragonwing™ Q-6690 · 8 núcleos · hasta 2.9 GHz (específico SKU)",
+    "memoria": "8 GB LPDDR RAM / 128 GB UFS 3.1 Flash · 12 GB LPDDR5 RAM / 256 GB UFS 3.1 Flash",
+    "expansion": "Tarjeta MicroSD hasta 2 TB · accesible por usuario",
+    "sim": "Una tarjeta SIM física + eSIM dual",
+    "pantalla": {
+      "tamaño": "6.0 pulgadas",
+      "resolucion": "2160 × 1080 Full HD+",
+      "tipo": "AMOLED dinámico",
+      "brillo": "1500 nits",
+      "cristal": "Gorilla Glass Victus",
+      "caracteristicas": "Tasa de actualización adaptiva · ópticamente vinculado al panel táctil"
+    },
+    "panel_tactil": "Capacitivo multimodal con dedo (con/sin guantes) o lápiz óptico pasivo · protección contra gotas · recubrimiento antihuellas",
+    "sistema_operativo": "Android · ver versiones en zebra.com/android-versions",
+    "seguridad": "Android Strongbox con Secure Element IC · FIPS 140-2 (ISO 19790) · Common Criteria (ISO 15408) · Secure Boot · Verified Boot",
+    "wifi": {
+      "estandar": "IEEE 802.11 be/ax/ac/n/a/g/b — Wi-Fi 7 Certified",
+      "bandas": "Tribanda 2.4 GHz + 5 GHz + 6 GHz · 2x2 MU-MIMO",
+      "caracteristicas": "MLO simultáneo en doble banda · IPv4 · IPv6 · Wi-Fi Aware",
+      "velocidad_6GHz": "Hasta 5764 Mbps",
+      "velocidad_5GHz": "Hasta 2882 Mbps",
+      "velocidad_24GHz": "Hasta 344 Mbps",
+      "roaming": "802.11r Fast BSS Transition · PMK Caching · Cisco CCKM · OKC"
+    },
+    "bluetooth": "Clase 1 y 2 configurables · Bluetooth V6.0 con 2X2 Tx · BLE beacon integrado por chipset",
+    "celular": {
+      "generacion": "5G FR1 (Sub-6 GHz) · 4G LTE · 3G",
+      "caracteristicas": "Rel-17 · Dual SIM / Dual Standby · Gigabit LTE-A · 5G NR NSA/SA · CA LTE/NR · 4x4 DL MIMO",
+      "privado": "CBRS · B48/53/106/68"
+    },
+    "rfid_integrado": {
+      "tipo": "UHF RFID de corto alcance integrado",
+      "alcance": "Hasta 6.5 pies (2m)",
+      "velocidad": "Más de 200 etiquetas por segundo",
+      "estandares": "EPC Clase 1 Gen 2 · EPC Gen 2 V2",
+      "frecuencias": "865-868 MHz (UE) · 902-928 MHz (EE.UU.)"
+    },
+    "escaneo": {
+      "motores_disponibles": [
+        "SR500 1D/2D — captura en todas condiciones de iluminación incluyendo luz solar",
+        "SR560 1D/2D — buscador de código de barras 2D mejorado · captura rápida en movimiento",
+        "AC670 Advanced Range Color 1D/2D — hasta 100 pies (30m) de distancia"
+      ]
+    },
+    "camara_posterior": {
+      "principal": "50 MP con píxel 0.6 µm · autofoco PDAF · flash LED equilibrado · HDR",
+      "alternativa": "50 MP con píxel 1 µm · autofoco QPD AF (algunos SKU)",
+      "ultra_gran_angular": "13 MP · autofoco PDAF · infinity desde 5 cm (opcional)"
+    },
+    "camara_frontal": "8 MP · enfoque fijo",
+    "tof": "Sensor iTOF (Time-of-Flight) para datos 3D · disponible en algunos SKU",
+    "nfc": {
+      "estandares": "ISO 14443 tipo A y B · Mifare · FeliCa · ISO 15693 · NFC Forum tags 2-5 · Mifare Desfire EV1/EV2/EV3",
+      "capacidades": "EMVCO Read Range 2 · emulación de tarjeta host · pagos sin contacto · Apple ECP1.0/2.0 · Google Smart Tap · VAS"
+    },
+    "gps": "GPS · GLONASS · a-GLONASS · Galileo · Beidou · QZSS · Triple Banda GNSS L1+L5+L2 · a-GPS · soporta XTRA (solo WWAN SKU)",
+    "audio": "Altavoces estéreo · 2 micrófonos · USB-C o BLE Audio 5.3 · VoNR · VoLTE · VoIP PTT",
+    "bateria": {
+      "estandar": "5000 mAh (19.45 Wh) · PowerPrecision+",
+      "extendida": "7240 mAh (28.16 Wh) · PowerPrecision+",
+      "inalambrica": "5000 mAh compatible Qi",
+      "carga_rapida": "0 a 70% en 45 minutos",
+      "cambio_caliente": true
+    },
+    "puertos": "USB tipo C (USB 3.1) inferior · E/S posterior USB 2.0",
+    "botones": "Botones duales de escaneo · botón PTT · volumen arriba/abajo",
+    "notificaciones": "Tono audible · LED multicolor · vibración",
+    "resistencia_caidas": {
+      "amb_temp": "12 pies (3.66m) sobre concreto a temperatura ambiente",
+      "temp_extrema": "8 pies (2.44m) de -20°C a +50°C · MIL-STD-810H"
+    },
+    "resistencia_golpes": "3500 impactos desde 3.3 pies (1m)",
+    "sellado": "IP68 + IP65 · IEC 60529",
+    "temperatura_operacion": "-20°C a 50°C / -4°F a 122°F",
+    "temperatura_almacenamiento": "-40°C a 70°C / -40°F a 158°F",
+    "humedad": "5% a 95% sin condensación",
+    "esd": "+/-20 kV descarga de aire · +/-8 kV descarga directa · +/-10 kV indirecta",
+    "dimensiones": "165.0 × 77.9 × 15.5 mm",
+    "peso": {
+      "bateria_5000": "284g / 10.02 oz",
+      "bateria_7240": "314g / 11.08 oz"
+    },
+    "normativa_ambiental": "RoHS 2011/65/UE · REACH SVHC 1907/2006 · EPEAT Gold Certified",
+    "garantia": "1 año estándar"
+  },
+  "sensores_interactivos": [
+    "Sensor de luz — ajuste automático de brillo",
+    "Giroscopio 3 ejes + acelerómetro 3 ejes",
+    "Magnetómetro eCompass",
+    "Sensor de presión/barómetro (solo WWAN SKU)",
+    "Sensor de proximidad"
+  ],
+  "zebra_dna": "DataWedge · Device Tracker · Enterprise Home Screen · StageNow · WorryFree WiFi · PTT Express · Workforce Connect PTT Pro · Workforce Connect Voice · Identity Guardian · Device Guardian",
+  "mercados_aplicaciones": {
+    "transporte_logistica": ["Prueba de entrega/recolección/condición", "Servicios de localización", "Seguimiento de paquetes/palés", "Entrega puerta a puerta", "Optimización de rutas", "Registro electrónico del conductor", "Facturación/pago", "Control de inventario", "Dimensiones del empaque"],
+    "tecnico_campo": ["Experto remoto", "Punto de venta móvil", "Documentación", "Inventario de partes", "Facturación/firma del cliente"],
+    "retail": ["Precio/comprobaciones de inventario", "BOPIS/BOPAC", "Administración de inventario", "Recuentos de inventario"],
+    "almacen_manufactura": ["Recolección/almacenamiento/envío/recepción", "Control de inventario", "Logística inversa"]
+  },
+  "imagen_producto": "/IMG/02_Handhelds/tc701-photography-product-render-beauty-camera-ports.png",
+  "pdf_path": "/pdf_zebra/hoja-de-especificaciones-de-la-computadora-móvil-tc701.pdf",
+  "pdf_disponible": true,
+  "contacto_smpc": {
+    "telefono": "5517834605",
+    "email": "ventas@mainservicepc.com",
+    "web": "https://mainservicepc.com"
+  }
+}

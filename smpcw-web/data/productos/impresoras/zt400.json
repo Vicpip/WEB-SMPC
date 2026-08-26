@@ -1,0 +1,119 @@
+{
+  "id": "zt400",
+  "nombre": "Serie ZT400",
+  "modelos": ["ZT411", "ZT421"],
+  "categoria": "impresoras",
+  "subcategoria": "industrial",
+  "tagline": "Un nuevo nivel de rendimiento, versatilidad y facilidad de uso",
+  "descripcion_corta": "La serie industrial más desplegada en la industria. Disponible en 4 y 6 pulgadas con 203, 300 y 600 ppp, RFID instalable en campo y conectividad completa para manufactura, transporte y logística.",
+  "descripcion_larga": "Mantenga el funcionamiento eficiente de las operaciones críticas con las impresoras duraderas Series ZT400. Disponibles en tres resoluciones y dos anchos de impresión, sirven para una amplia gama de aplicaciones. La conectividad instalable en el campo, las opciones de RFID y de administración de materiales le permiten agregar fácilmente nuevas funciones a medida que evolucionan sus necesidades.",
+  "caracteristicas_clave": [
+    "Disponible en 4 pulgadas (ZT411) y 6 pulgadas (ZT421)",
+    "203, 300 y 600 ppp — 600 ppp solo disponible en ZT411",
+    "RFID instalable en campo con opción exclusiva para etiquetas sobre metal (ZT411)",
+    "Dos ranuras de comunicación abiertas para expansión futura",
+    "Puertos USB Host duales para escáner y teclado simultáneos",
+    "Retrocompatible con EPL, ZPL y lenguajes de otras marcas (Virtual Devices)",
+    "Pantalla táctil a color 4.3 pulgadas con menú de íconos",
+    "Luces LED bicolor para estado de impresora a distancia",
+    "Marco metálico con engranajes reforzados con fibra de carbono",
+    "Certificación ENERGY STAR"
+  ],
+  "especificaciones": {
+    "sistema_operativo": "Link-OS®",
+    "resolucion": "203 ppp / 300 ppp (opcional) / 600 ppp (opcional solo ZT411)",
+    "memoria": "256 MB SDRAM · 512 MB Flash lineal integrada",
+    "velocidad_maxima": {
+      "ZT411": "14 ips / 356 mm por segundo",
+      "ZT421": "12 ips / 305 mm por segundo"
+    },
+    "ancho_maximo_impresion": {
+      "ZT411": "104 mm / 4.09 in",
+      "ZT421": "168 mm / 6.6 in"
+    },
+    "longitud_impresion": {
+      "ZT411_203ppp": "157 in / 3988 mm",
+      "ZT411_300ppp": "73 in / 1854 mm",
+      "ZT411_600ppp": "39 in / 991 mm",
+      "ZT421_203ppp": "102 in / 2591 mm",
+      "ZT421_300ppp": "45 in / 1143 mm"
+    },
+    "sensores_material": "Dobles ajustables: transmisivo y reflexivo",
+    "material": {
+      "ancho_ZT411_cortador": "25.4 mm a 114 mm / 1.00 in a 4.5 in",
+      "ancho_ZT411_rebobinado": "25.4 mm a 108 mm / 1.00 in a 4.25 in",
+      "ancho_ZT421_cortador": "51 mm a 178 mm / 2.00 in a 7.0 in",
+      "ancho_ZT421_rebobinado": "51 mm a 171 mm / 2.00 in a 6.75 in",
+      "rollo_maximo": "203 mm diámetro externo en núcleo de 76 mm diámetro interno",
+      "grosor": "0.058 mm a 0.25 mm",
+      "tipos": "Continuo, troquelado, muesca, marca negra"
+    },
+    "cinta": {
+      "longitud_estandar": "450 m / 1476 pies",
+      "ancho_ZT411": "51 mm a 110 mm / 2.00 in a 4.33 in",
+      "ancho_ZT421": "51 mm a 174 mm / 2.00 in a 6.85 in",
+      "nucleo": "25 mm / 1.0 in diámetro interno"
+    },
+    "conectividad_estandar": "Ethernet 10/100 · USB 2.0 · RS-232 · Bluetooth 4.1 · USB Host dual",
+    "conectividad_opcional": "Wi-Fi 802.11ac doble banda · Paralelo · Interfaz aplicador · Ethernet 10/100",
+    "temperatura_operacion": {
+      "transferencia_termica": "5°C a 40°C / 40°F a 104°F",
+      "termica_directa": "0°C a 40°C / 32°F a 104°F"
+    },
+    "temperatura_almacenamiento": "-40°C a 60°C / -40°F a 140°F",
+    "humedad_operacion": "20% a 85% sin condensación",
+    "humedad_almacenamiento": "5% a 85% sin condensación",
+    "especificaciones_electricas": "100-240 VCA autodetectable (PFC) · 50-60 Hz · ENERGY STAR",
+    "rfid_opcional": {
+      "protocolos": "UHF EPC Gen 2 V2 · ISO/IEC 18000-63 · RAIN RFID",
+      "modelos_compatibles": "4 pulgadas y 6 pulgadas",
+      "especial": "Kit RFID sobre metal instalable en campo (solo ZT411)"
+    },
+    "dimensiones": {
+      "ZT411_cerrada": "495 × 269 × 324 mm · 16.33 kg / 36 lb",
+      "ZT421_cerrada": "495 × 336 × 324 mm · 18.14 kg / 40 lb"
+    },
+    "firmware": "ZPL · ZPL II · ZBI 2.0 · EPL · EPL2 · XML",
+    "homologaciones": {
+      "seguridad": "IEC 60950 · EN 55022 Clase B · EN 55024 · EN 61000-3-2 · EN 61000-3-3",
+      "emisiones": "cTUVus · CE · FCC-B · ICES-003 · VCCI · C-Tick · NOM · S-Mark · CCC · CU · BSMI · KCC · SABS · IN-Metro"
+    },
+    "garantia": "1 año estándar"
+  },
+  "opciones_accesorios": {
+    "manipulacion_materiales": [
+      "Rebobinado interno en núcleo de 3 in",
+      "Despegado frontal pasivo",
+      "Cortador de guillotina frontal con bandeja de captura",
+      "Soporte de materiales con eje de 1 in (solo ZT411)",
+      "Suministro de cinta con tinta hacia dentro (solo ZT411)"
+    ],
+    "conectividad": ["Wi-Fi 802.11ac doble banda", "Bluetooth", "Paralelo bidireccional", "Ethernet 10/100", "Interfaz aplicador"],
+    "teclado": "ZKDU para aplicaciones de impresión independientes"
+  },
+  "mercados_aplicaciones": {
+    "manufactura": ["Trabajo en curso", "Identificación de productos/números de serie", "Etiquetado de empaques", "Etiquetado de recepción/archivado"],
+    "transporte_logistica": ["Preparación/empaque de pedidos", "Envío/recepción", "Despacho directo", "Etiquetado para cumplimiento"],
+    "retail": ["Centros de distribución", "Operaciones administrativas"],
+    "salud": ["Etiquetado para laboratorios", "Etiquetado para bancos de sangre", "Seguimiento de activos", "Etiquetado para farmacias"]
+  },
+  "imagen_producto": "/IMG/03_Printers/ZT410/ZT411-5.png",
+  "imagenes_adicionales": [
+    "/IMG/03_Printers/ZT410/ZT411-1.png",
+    "/IMG/03_Printers/ZT410/ZT411-2.png",
+    "/IMG/03_Printers/ZT410/ZT411-3.png",
+    "/IMG/03_Printers/ZT410/ZT411-4.png",
+    "/IMG/03_Printers/ZT410/ZT411.png",
+    "/IMG/03_Printers/ZT410/ZT411-6.jpg",
+    "/IMG/03_Printers/ZT410/ZT411-7.jpg",
+    "/IMG/03_Printers/ZT410/ZT411-8.jpg"
+
+  ],
+  "pdf_path": "/pdf_zebra/hoja-de-especificaciones-de-la-serie-zt400.pdf",
+  "pdf_disponible": true,
+  "contacto_smpc": {
+    "telefono": "5517834605",
+    "email": "ventas@mainservicepc.com",
+    "web": "https://mainservicepc.com"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "zt600",
+  "nombre": "Serie ZT600",
+  "modelos": ["ZT610", "ZT620"],
+  "categoria": "impresoras",
+  "subcategoria": "industrial",
+  "tagline": "La Xi Series de nueva generación — más inteligencia y robustez industrial",
+  "descripcion_corta": "Las impresoras industriales más avanzadas de Zebra. La ZT610 y ZT620 combinan durabilidad reforzada y rendimiento excepcional en una plataforma preparada para el futuro, con fiabilidad 24/7 en los entornos más exigentes.",
+  "descripcion_larga": "Aprovechando el legado de la Xi Series, la ZT610 y ZT620 están diseñadas para navegar un escenario tecnológico en rápida evolución. Si le preocupan las crecientes demandas de la línea de producción, el aumento de las complejidades operativas, la integración de sistemas dispares o el control de los costes de inversión, las impresoras de la serie ZT600 tienen lo que necesita hoy y en los próximos años.",
+  "caracteristicas_clave": [
+    "Pantalla táctil a color de 4.3 pulgadas con navegación por íconos",
+    "Impresión de microetiquetas a 600 ppp para etiquetas de solo 3 mm de longitud",
+    "Carcasa completamente metálica para operación 24/7",
+    "Gestión térmica integrada sin ventiladores — bloquea polvo y residuos",
+    "Cabezal de impresión de cambio rápido sin cables ni complicaciones",
+    "RFID integrable en campo — UHF EPC Gen 2 V2, ISO/IEC 18000-63, RAIN RFID",
+    "Compatible con AirWatch, SOTI y Link-OS Cloud Connect",
+    "Dos ranuras de comunicación abiertas para expansión futura",
+    "Sensores de material dobles: por transmisión y por reflexión",
+    "Códigos QR vinculados a videos de ayuda específicos de error"
+  ],
+  "especificaciones": {
+    "sistema_operativo": "Link-OS®",
+    "resolucion": "203 ppp / 300 ppp (opcional) / 600 ppp (opcional solo ZT610)",
+    "memoria": "1 GB RAM · 2 GB Flash lineal incorporada",
+    "velocidad_maxima": {
+      "ZT610": "14 ips / 356 mm por segundo",
+      "ZT620": "12 ips / 305 mm por segundo"
+    },
+    "ancho_maximo_impresion": {
+      "ZT610": "104 mm / 4.09 in",
+      "ZT620": "168 mm / 6.6 in"
+    },
+    "longitud_impresion_continua": {
+      "ZT610_203ppp": "3810 mm / 150 in",
+      "ZT610_300ppp": "2540 mm / 100 in",
+      "ZT610_600ppp": "762 mm / 30 in",
+      "ZT620_203ppp": "2032 mm / 80 in",
+      "ZT620_300ppp": "2032 mm / 80 in"
+    },
+    "sensores_material": "Dobles: por transmisión y por reflexión",
+    "material": {
+      "ancho_ZT610": "20 mm a 114 mm / 0.79 in a 4.5 in",
+      "ancho_ZT620": "51 mm a 180 mm / 2.00 in a 7.1 in",
+      "rollo_maximo": "203 mm diámetro externo en núcleo de 76 mm diámetro interno",
+      "grosor": "0.058 mm a 0.25 mm",
+      "tipos": "Continuo, troquelado, muesca, marca negra"
+    },
+    "cinta": {
+      "longitud_estandar": "450 m / 1476 pies",
+      "ancho_ZT610": "20 mm a 110 mm / 0.79 in a 4.33 in",
+      "ancho_ZT620": "51 mm a 170 mm / 2.0 in a 6.7 in",
+      "nucleo": "25.4 mm / 1.0 in diámetro interno"
+    },
+    "conectividad_estandar": "USB 2.0 alta velocidad · RS-232 · Gigabit Ethernet · Bluetooth 4.0",
+    "conectividad_opcional": "Wi-Fi 802.11ac · IPv6 · Paralelo · Interfaz aplicador",
+    "temperatura_operacion": {
+      "transferencia_termica": "5°C a 40°C / 40°F a 104°F",
+      "termica_directa": "0°C a 40°C / 32°F a 104°F"
+    },
+    "temperatura_almacenamiento": "-30°C a 60°C / -22°F a 140°F",
+    "humedad_operacion": "20% a 85% sin condensación",
+    "especificaciones_electricas": "90-265 VCA autodetectable (PFC) · 47-63 Hz · 250 vatios · ENERGY STAR",
+    "rfid_opcional": {
+      "protocolos": "UHF EPC Gen 2 V2 · ISO/IEC 18000-63 · RAIN RFID",
+      "modelos_compatibles": "4 pulgadas y 6 pulgadas",
+      "codificacion": "Flexible — selecciona automáticamente ajustes óptimos"
+    },
+    "dimensiones": {
+      "ZT610_cerrada": "505 × 268.2 × 395.68 mm · 22.7 kg / 50 lb",
+      "ZT620_cerrada": "505 × 341.45 × 395.68 mm · 26 kg / 57.4 lb"
+    },
+    "firmware": "ZPL · ZPL II · ZBI 2.0 · XML",
+    "homologaciones": "IEC 60950 · EN 55022 · EN 55024 · CE · FCC-B · NOM · CCC · BSMI · KCC",
+    "garantia": "1 año estándar"
+  },
+  "opciones_accesorios": {
+    "manipulacion_materiales": ["Rebobinado interno", "Cortador de guillotina frontal", "Eje con suministro de cinta"],
+    "conectividad": ["Wi-Fi 802.11ac", "Paralelo", "Ethernet", "Interfaz aplicador", "IPv6"],
+    "pantalla": "Táctil a color 4.3 in · alta intensidad",
+    "teclado": "ZKDU para aplicaciones de impresión independientes"
+  },
+  "software_print_dna": {
+    "herramientas_desarrollo": "Integración rápida con dispositivos y aplicaciones Zebra",
+    "herramientas_gestion": "Printer Profile Manager Enterprise — administración remota desde navegador",
+    "herramientas_productividad": "Optimización de tareas y flujos de trabajo",
+    "herramientas_visibilidad": "Seguimiento y análisis de estado, rendimiento y uso de impresoras"
+  },
+  "mercados_aplicaciones": {
+    "manufactura": ["Productos semiacabados", "Identificación y números de serie", "Etiquetado de envases", "Etiquetado de recepción/almacenaje"],
+    "transporte_logistica": ["Recogida de pedidos/embalaje", "Envío/recepción", "Muelle cruzado", "Etiquetas de normativas"],
+    "retail": ["Centros de distribución", "Procesos internos en tienda"],
+    "salud": ["Etiquetas para laboratorio", "Etiquetado para banco de sangre", "Trazabilidad de activos", "Etiquetado para farmacia"]
+  },
+  "imagen_producto": "/IMG/03_Printers/ZT610/ZT610-1.png",
+  "imagenes_adicionales": [
+    "/IMG/03_Printers/ZT610/ZT610-1.png",
+    "/IMG/03_Printers/ZT610/ZT610-2.png",
+    "/IMG/03_Printers/ZT610/ZT610.png",
+    "/IMG/03_Printers/ZT610/ZT610-3.png",
+    "/IMG/03_Printers/ZT610/ZT610-4.jpg",
+    "/IMG/03_Printers/ZT610/ZT610-5.jpg"
+  ],
+  "video": "03_Printers/ZT610/zt610mlp-video-microlabel-4k-webres-en-us.mp4",
+  "videos": [
+    {
+      "url": "/IMG/03_Printers/ZT610/zt610mlp-video-microlabel-4k-webres-en-us.mp4",
+      "titulo": "ZT610 — Impresora de etiquetas industriales"
+    }
+  ],
+  "pdf_path": "/pdf_zebra/hoja-de-especificaciones-de-las-impresoras-industriales-de-la-serie-zt600.pdf",
+  "pdf_disponible": true,
+  "contacto_smpc": {
+    "telefono": "5517834605",
+    "email": "ventas@mainservicepc.com",
+    "web": "https://mainservicepc.com"
+  }
+}

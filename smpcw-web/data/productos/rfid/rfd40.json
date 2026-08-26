@@ -1,0 +1,91 @@
+{
+  "id": "rfd40",
+  "nombre": "RFD40 UHF RFID",
+  "modelos": ["RFD40 Standard"],
+  "categoria": "rfid",
+  "subcategoria": "handheld-rfid",
+  "tagline": "Base estándar RFD40 UHF RFID — más rápido, más inteligente, listo para el futuro",
+  "descripcion_corta": "Base RFID UHF que convierte computadoras móviles Zebra compatibles en lectores RFID de alto desempeño. Más de 1300 lecturas/segundo, tecnología eConnex para emparejamiento instantáneo y batería 7000 mAh.",
+  "descripcion_larga": "Su empresa enfrenta el desafío de trabajar de manera más rápida y eficiente que nunca. Obtenga la ventaja que necesita con la base estándar RFD40 UHF RFID. Disminuya el tiempo de conteo de ciclos con más lecturas de etiquetas por segundo. Registe el inventario más rápido o localice activos críticos fácilmente con el modo de búsqueda ultrapreciso y un disparador de tres funciones. Esta solución potente y eficaz de RAIN RFID está lista para satisfacer todas sus necesidades de RFID durante mucho tiempo en el futuro.",
+  "caracteristicas_clave": [
+    "Más de 1300 etiquetas por segundo — 30% más rápido que el competidor más cercano",
+    "Modo de búsqueda ultrapreciso para localización de activos específicos",
+    "Tecnología eConnex™ para emparejamiento instantáneo sin herramientas",
+    "Compatible con TC21/26, EC50/55 y modelos Zebra futuros",
+    "Batería 7000 mAh PowerPrecision+ con pie de bloqueo anti-robo",
+    "Disparador de triple función: RFID + barcode + función programable por usuario",
+    "Modo batch: captura hasta 40,000 etiquetas sin conexión en tiempo real",
+    "Liberación rápida de batería sin retirar la computadora móvil",
+    "Adaptadores de base fáciles de cambiar sin herramientas",
+    "SDK basado en SDK para equipos de mano RFID actuales — solo requiere recompilación",
+    "Conectividad con 123RFID Desktop vía USB o soporte para configuración en vivo",
+    "Puerto USB-C para conexión como lector RFID a PC Windows"
+  ],
+  "especificaciones": {
+    "rfid": {
+      "normas_compatibles": "EPC Clase 1 Gen2 · EPC Gen2 V2",
+      "motor": "Tecnología de radio privada de Zebra",
+      "velocidad_maxima": "Más de 1300 etiquetas por segundo",
+      "alcance_nominal": "Más de 19.7 ft / ~6m",
+      "frecuencias": {
+        "eeuu": "902-928 MHz · 0-30 dBm (EIRP)",
+        "ue": "865-868 MHz · 0-30 dBm (EIRP) · 916.3, 917.5 y 918.7 MHz · 0-30 dBm (EIRP)",
+        "japon": "916-921 MHz (con LBT) · 0-30 dBm (EIRP)"
+      }
+    },
+    "conexion_host": "eConnex™ (conexión eléctrica de 8 pines) · Cable USB-C · Soporte para USB",
+    "computadoras_host_compatibles": "Computadoras móviles y tabletas Zebra · PC con Windows",
+    "adaptadores": "eConnex™ para TC21/26 · EC50/55 · modelos futuros",
+    "bateria": {
+      "tipo": "Ion de litio de liberación rápida PowerPrecision+",
+      "capacidad": "7000 mAh",
+      "seguridad": "Pie de bloqueo de batería fijo que previene daños o robo"
+    },
+    "notificacion": "LED de decodificación · LED de estado de batería · indicador sonoro",
+    "entradas_usuario": "Activador de triple función programable por el usuario",
+    "resistencia_caidas": "Múltiples caídas desde 5 ft / 1.5m sobre concreto",
+    "resistencia_golpes": "500 ciclos (1000 caídas desde 1.6 ft / 0.5m) a temperatura ambiente",
+    "sellado": "IP54",
+    "humedad": "5% a 85% sin condensación",
+    "esd": "+/-15 kV descarga de aire · +/-8 kV descarga directa · +/-8 kV descarga indirecta CC",
+    "temperatura_operacion": "-10°C a 50°C / 14°F a 122°F",
+    "temperatura_almacenamiento": "-40°C a 70°C / -40°F a 158°F",
+    "dimensiones": "15.1 × 8.4 × 16.65 cm / 5.94 × 3.3 × 6.5 in",
+    "peso_con_bateria": "~541g / ~19.1 oz",
+    "cumplimiento_normativo": {
+      "emi_emc": "FCC Parte 15 Subparte B Clase B · ICES 003 Clase B · EN 301 489-1 · EN 301 489-3 · EN 55035 · EN 55032 Clase B · EN 60601-1-2",
+      "seguridad_electrica": "IEC 62368-1 · UL 62368-1 · CAN/CSA-C22.2",
+      "exposicion_rf": "UE: EN 50364 · EN 62369-1 · EN 50566 · EN 62311 · EE.UU.: FCC Parte 2 · OET Boletín 65 Suplemento C · Canadá: RSS-102",
+      "rfid": "EU EN 302 208 · FCC Parte 15 Subparte C · RSS-247"
+    },
+    "accesorios_carga": {
+      "bases": "Soporte · Base de carga de 1 ranura · Base de carga de 1 ranura + base USB · Base de múltiples ranuras · Base Ethernet y carga de múltiples ranuras · Cargador de batería de 4 ranuras",
+      "cables": "Cable USB-C · Cubo USB de pared"
+    },
+    "otros_accesorios": "Adaptadores eConnex para computadoras compatibles · Pie de bloqueo para batería · Funda para cinturón",
+    "garantia": "1 año estándar"
+  },
+  "capacidades_desarrollo": {
+    "sdk": "Basado en SDK para equipos de mano RFID actuales de Zebra — solo requiere recompilación con nuevo SDK",
+    "configuracion": "123RFID Desktop vía USB o soporte — configuración en vivo y fuera de línea",
+    "modo_batch": "Captura hasta 40,000 etiquetas RFID sin conexión · sincronización posterior al host",
+    "standalone": "Conexión como lector RFID a PC Windows vía USB-C o soporte"
+  },
+  "mercados_aplicaciones": {
+    "retail": ["Recuento de ciclos", "Búsqueda de artículos", "Cumplimiento de planogramas", "Devoluciones", "Administración de inventario", "Gestión de almacenes", "BOPIS/BOPAC", "Entrega directa en tienda", "Contabilidad en ruta"],
+    "organizaciones": ["Registro y administración", "Billetaje: conciertos y eventos", "Tarjetas de fidelización", "Seguridad y trazabilidad de alimentos", "Administración de inventario", "Servicio en el campo"],
+    "salud": ["Rastreo de muestras", "Seguimiento de pacientes", "Administración de activos en hospitales", "Administración de personal", "Identificación y admisión", "Administración de medicamentos", "Farmacia"]
+  },
+  "imagen_producto": "/IMG/01_RFID/TC26_RFD90/rfd90-photography-website-blog-long-range-tc26-manufacturing-plant-floor-part-rfid-1280x720.jpg",
+  "imagenes_adicionales": [
+    "/IMG/01_RFID/RFD90/rfd90-long-range-tc7x-multi-cradle-9090-photography-product-front-facing-no-shadow.png",
+    "/IMG/01_RFID/TC26_RFD90/rfd90-photography-website-blog-long-range-tc26-manufacturing-plant-floor-part-rfid-1280x720.jpg"
+  ],
+  "pdf_path": "/pdf_zebra/hoja-de-especificaciones-de-base-estándar-rfd40-uhf-rfid.pdf",
+  "pdf_disponible": true,
+  "contacto_smpc": {
+    "telefono": "5517834605",
+    "email": "ventas@mainservicepc.com",
+    "web": "https://mainservicepc.com"
+  }
+}

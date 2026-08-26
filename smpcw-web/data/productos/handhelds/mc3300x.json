@@ -1,0 +1,138 @@
+{
+  "id": "mc3300x",
+  "nombre": "MC3300x",
+  "modelos": [
+    "MC3300x Disparador Recto 0°",
+    "MC3300x Disparador Recto 45°",
+    "MC3300x Torreta/Cabezal Giratorio",
+    "MC3300x Tipo Pistola"
+  ],
+  "categoria": "handhelds",
+  "subcategoria": "mc-series",
+  "serie": "MC3x",
+  "tagline": "El ordenador móvil avanzado, versátil y ligero pero resistente, con teclado y táctil",
+  "descripcion_corta": "Combina pantalla táctil y teclado físico en cuatro factores de forma. Batería 7000 mAh estándar para 3 turnos, escaneado hasta 21.4 metros con SE4850, y hasta 3000 sacudidas de resistencia. El dispositivo definitivo para almacén, manufactura y retail.",
+  "descripcion_larga": "El MC3300x es el siguiente paso evolutivo de la familia MC3000, que combina teclado físico y pantalla táctil en un solo dispositivo. Incorpora la arquitectura Android más avanzada, potente y segura de Zebra, incluida una opción de escaneado de mayor alcance que captura los códigos de barras en las estanterías más altas del almacén con facilidad, y baterías con un 35% más de capacidad con autonomía para tres turnos. Mejore la productividad y la eficiencia de los trabajadores desde la planta de fabricación hasta el almacén.",
+  "caracteristicas_clave": [
+    "Cuatro factores de forma: pistol grip · torreta giratoria · recto 0° · recto 45°",
+    "Combinación única de pantalla táctil + teclado físico (alfanumérico · numérico · funcional)",
+    "Batería 7000 mAh PowerPrecision+ estándar — autonomía para 3 turnos completos",
+    "Escáner SE4850 de largo alcance — captura hasta 21.4m (70 ft) de distancia",
+    "Campo de visión más amplio del mercado para captura de códigos anchos a corta distancia",
+    "Caídas desde 1.8m / 6 ft (MIL-STD-810G) · 3000 sacudidas desde 1m · IP64",
+    "Corning Gorilla Glass en panel táctil y ventana de escaneo",
+    "NFC para emparejamiento instantáneo con periféricos Zebra",
+    "Bluetooth 5.0 — conecta escáneres de anillo, impresoras y auriculares",
+    "Cámara 13 MP con flash LED (modelos recto y torreta)",
+    "Android 10 con LifeGuard for Android incluido",
+    "Más de 17 herramientas Mobility DNA para productividad"
+  ],
+  "especificaciones": {
+    "cpu": "Qualcomm SnapdragonTM 660 · 8 núcleos · 2.2 GHz",
+    "memoria": "4 GB RAM / 32 GB Flash",
+    "expansion": "MicroSD hasta 32 GB (SDHC) · SDXC hasta 512 GB",
+    "pantalla": {
+      "tamaño": "4 pulgadas",
+      "resolucion": "800 × 480 WVGA",
+      "tipo": "Color con retroiluminación LED",
+      "cristal": "Corning Gorilla Glass",
+      "tactil": "Corning Glass con cámara de aire · dedo · dedo con guante · lápiz conductor"
+    },
+    "teclado": {
+      "alfanumerico": "47 teclas",
+      "numerico": "29 teclas",
+      "funcional_numerico": "38 teclas",
+      "nota": "Teclado físico disponible en todos los modelos"
+    },
+    "sistema_operativo": "Android 10 en modo restringido Zebra · compatible con futuras versiones Android · LifeGuard for Android",
+    "wifi": {
+      "estandar": "IEEE 802.11 a/b/g/n/ac · Wi-Fi Certified · IPv4 · IPv6",
+      "tecnologia": "2x2 MU-MIMO",
+      "velocidad_5GHz": "Hasta 866.7 Mbps",
+      "velocidad_24GHz": "Hasta 300 Mbps"
+    },
+    "bluetooth": "Clase 2 · Bluetooth v5.0 BR/EDR + BLE",
+    "nfc": "ISO 14443 tipos A y B · Felica · ISO 15693 · modo P2P · emulación de tarjeta host (HCE)",
+    "escaneo": {
+      "SE4850_largo_alcance": {
+        "descripcion": "Escáner 1D/2D de largo alcance ERI",
+        "alcance_min": "7.62 cm / 3 in",
+        "alcance_max": "21.4 m / 70 ft",
+        "campo_vision": "El más amplio del mercado para captura de barras anchos a corta distancia"
+      },
+      "SE4770_estandar": {
+        "descripcion": "Escáner 1D/2D estándar",
+        "alcance": "Hasta 60 cm / 24 in",
+        "caracteristicas": "Gran zona de captura para simplificar apuntar y disparar"
+      },
+      "SE965_1D": {
+        "descripcion": "Escáner 1D láser best-in-class",
+        "alcance": "Hasta 4.9 m / 16 ft"
+      },
+      "nota": "Captura barcodes arañados, sucios, mal impresos o bajo retractilado"
+    },
+    "camara": "13 MP con flash LED opcional (solo modelos disparador recto y torreta)",
+    "voz": "PTT Express · Workforce Connect PTT Pro (suscripción) · Workforce Connect Voice (PBX completo)",
+    "audio": "Altavoz y micrófono integrados",
+    "bateria": {
+      "capacidad": "7000 mAh Li-Ion PowerPrecision+",
+      "voltaje": "3.6 V",
+      "carga_completa": "Menos de 5 horas",
+      "cambio_caliente": "Con persistencia temporal de sesiones WLAN/Bluetooth",
+      "retrocompatibilidad": "Baterías de 2740 mAh (1X) y 5200 mAh (2X) del MC3300"
+    },
+    "conexiones_red": "USB 2.0 High Speed OTG (host/cliente) · WLAN · Bluetooth",
+    "resistencia_caidas": "1.8 m / 6 ft sobre hormigón (MIL-STD-810G) en rango de temperatura de funcionamiento",
+    "resistencia_sacudidas": "3000 sacudidas desde 1 m / 3.3 ft · supera especificación IEC",
+    "sellado": "IP64",
+    "temperatura_operacion": "-20°C a 50°C / -4°F a 122°F",
+    "temperatura_almacenamiento": "-40°C a 70°C / -40°F a 158°F",
+    "humedad": "5% a 95% de HR sin condensación",
+    "choque_termico": "-40°C a 70°C / -40°F a 158°F",
+    "esd": "Descarga de aire ±15 kV · contacto ±8 kV directo e indirecto",
+    "vibracion": "Seno: máximo 4g de 5 Hz a 2 kHz · Aleatoria: 0.04 g²/Hz de 20 Hz a 2 kHz",
+    "dimensiones": {
+      "recto_0_y_45": "202.2 × 74.7 × 34.5 mm",
+      "torreta": "223.4 × 74.7 × 34.5 mm",
+      "pistola": "202.6 × 74.7 × 163.9 mm"
+    },
+    "peso": {
+      "recto_0": "445g / 15.7 oz",
+      "torreta": "460g / 16.2 oz",
+      "pistola": "522g / 18.4 oz",
+      "recto_45": "450g / 15.9 oz"
+    },
+    "normativa": "FCC Parte 15 Subparte B Clase B · ICES 003 Clase B · EN 301 489-1 · EN 301 489-3 · EN 55024 · EN 55032",
+    "seguridad_electrica": "UL 60950-1 · CAN/CSA C22.2 · IEC 60950-1 · EN 60950-1",
+    "garantia": "1 año estándar"
+  },
+  "mobility_dna": [
+    "All-touch Terminal Emulation (ATTE) powered by Wavelink — preinstalado y prelicenciado en modelo pistola",
+    "StayLinked SmartTEK para migración desde WinCE",
+    "DataWedge — captura y envío de datos a aplicaciones sin código",
+    "Device Tracker — localización de dispositivos extraviados",
+    "Enterprise Home Screen — control de apps accesibles",
+    "StageNow — configuración masiva por código de barras o NFC",
+    "WorryFree WiFi — rendimiento WLAN superior",
+    "Push-to-Talk Express · Workforce Connect PTT Pro",
+    "Workforce Connect Voice — terminal de centralita completo",
+    "PowerPrecision Console — gestión avanzada de baterías"
+  ],
+  "mercados_aplicaciones": {
+    "almacen_distribucion": ["Gestión de almacén", "Selección de pedidos y ubicación", "Procesamiento de devoluciones/logística inversa", "Aplicaciones de voz", "Transacciones EDI", "Gestión de patios"],
+    "manufactura": ["Gestión de inventario", "Reposición de línea de suministro", "Comprobación de seguridad", "Trazabilidad de piezas"],
+    "retail": ["Gestión de trastienda/almacén", "Verificación/actualización de precios", "Recepción en tienda", "Selección de pedidos y ubicación", "Gestión de inventario", "Comunicaciones en tienda"]
+  },
+  "imagen_producto": "/IMG/02_Handhelds/mobile-computer-portfolio-photography-website-3x2-3600.jpg",
+  "imagenes_adicionales": [
+    "/IMG/09_Industries/warehouse/zebra-nucleus-connector-mobile-app-warehouse-photography-lifestyle.jpg",
+    "/IMG/09_Industries/manufacturing/rfd90-photography-website-blog-long-range-tc26-manufacturing-plant-floor-part-rfid-1280x720.jpg"
+  ],
+  "pdf_path": "/pdf_zebra/hoja-de-especificaciones-del-ordenador-móvil-mc3300x.pdf",
+  "pdf_disponible": true,
+  "contacto_smpc": {
+    "telefono": "5517834605",
+    "email": "ventas@mainservicepc.com",
+    "web": "https://mainservicepc.com"
+  }
+}

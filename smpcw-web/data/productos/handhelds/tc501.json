@@ -1,0 +1,138 @@
+{
+  "id": "tc501",
+  "nombre": "TC501",
+  "modelos": ["TC501 Wi-Fi", "TC501 5G"],
+  "categoria": "handhelds",
+  "subcategoria": "tc-series",
+  "serie": "TC5x",
+  "tagline": "Computadora móvil resistente rediseñada para operaciones impulsadas por IA",
+  "descripcion_corta": "El caballo de batalla de almacenes y distribución worldwide, ahora con IA. Procesador Dragonwing Q-6690, pantalla AMOLED 6\" de 1500 nits, Wi-Fi 7, 5G, RFID UHF integrado y caídas hasta 8 pies (2.44m).",
+  "descripcion_larga": "La TC501 es la computadora móvil construida para la generación impulsada por IA. Un nuevo procesador innovador — el Dragonwing Q-6690 de Qualcomm — es el nuevo corazón de la TC501, construida específicamente para habilitar un alto rendimiento de IA en el dispositivo. Ofrece la tecnología de visualización más avanzada, la mayor memoria y las redes inalámbricas más rápidas de cualquier dispositivo TC5. Desarrolle aplicaciones con IA en días en lugar de meses con el paquete de IA de operaciones de Zebra.",
+  "caracteristicas_clave": [
+    "Procesador Qualcomm Dragonwing Q-6690 — hasta 300% más rápido que TC5 anteriores",
+    "Pantalla AMOLED 6\" Full HD+ · 1500 nits · Gorilla Glass Victus 2 · tasa adaptiva",
+    "Caídas hasta 8 pies (2.44m) a temperatura ambiente · 6 pies (-20°C a +50°C)",
+    "2000 impactos desde 3.3 pies (1m) con funda resistente",
+    "Wi-Fi 7 tribanda (2.4+5+6 GHz) + Bluetooth 6.0 + 5G con Dual SIM/eSIM",
+    "RFID UHF integrado de corto alcance en todos los modelos — más de 200 etiquetas/seg a 2m",
+    "Cámara trasera 50 MP · ultra gran angular 13 MP opcional",
+    "Escáner AC670 hasta 30m · SR560 y SR500 para uso intensivo",
+    "Sensor Time-of-Flight (iTOF) disponible en algunos SKU",
+    "Batería 5000 mAh estándar · 7240 mAh extendida · carga rápida 0-70% en 45 minutos",
+    "IP68 + IP65 · prueba de golpe térmico para ambientes extremos",
+    "Audio avanzado con IA — elimina ecos y suprime ruido de fondo"
+  ],
+  "especificaciones": {
+    "cpu": "Qualcomm® Dragonwing™ Q-6690 · 8 núcleos · hasta 2.9 GHz (específico SKU)",
+    "memoria": "8 GB LPDDR RAM / 128 GB UFS 3.1 Flash · 12 GB LPDDR5 RAM / 256 GB UFS 3.1 Flash",
+    "expansion": "Tarjeta MicroSD hasta 2 TB · accesible por usuario",
+    "sim": "Una tarjeta SIM física + eSIM dual",
+    "pantalla": {
+      "tamaño": "6.0 pulgadas",
+      "resolucion": "2160 × 1080 Full HD+",
+      "tipo": "AMOLED dinámico",
+      "brillo": "1500 nits",
+      "cristal": "Gorilla Glass Victus 2",
+      "caracteristicas": "Tasa de actualización adaptiva · 20% más área que TC5 anterior · ópticamente vinculado"
+    },
+    "panel_tactil": "Capacitivo multimodal con dedo (con/sin guantes) o lápiz óptico pasivo · protección contra gotas · recubrimiento antihuellas",
+    "sistema_operativo": "Android · ver versiones en zebra.com/android-versions",
+    "seguridad": "Android Strongbox con Secure Element IC · FIPS 140-2 (ISO 19790) · Common Criteria (ISO 15408) · Secure Boot · Verified Boot",
+    "wifi": {
+      "estandar": "IEEE 802.11 be/ax/ac/n/a/g/b — Wi-Fi 7 Certified",
+      "bandas": "Tribanda 2.4 GHz + 5 GHz + 6 GHz · 2x2 MU-MIMO",
+      "caracteristicas": "MLO en doble banda simultánea · IPv4 · IPv6 · Wi-Fi Aware",
+      "velocidad_6GHz": "Hasta 5764 Mbps",
+      "velocidad_5GHz": "Hasta 2882 Mbps",
+      "velocidad_24GHz": "Hasta 344 Mbps",
+      "roaming": "802.11r · PMK Caching · Cisco CCKM · OKC"
+    },
+    "bluetooth": "Clase 1 y 2 configurables · Bluetooth V6.0 · BLE beacon integrado",
+    "celular": {
+      "generacion": "5G FR1 · 4G LTE · 3G · 2G (ROW SKU)",
+      "caracteristicas": "Rel-17 · Dual SIM / Dual Standby · Gigabit LTE-A · 5G NR NSA/SA · LTE CA hasta 3DLCA · NR CA hasta 3DL",
+      "privado": "5G privado · CBRS"
+    },
+    "rfid_integrado": {
+      "tipo": "UHF RFID de corto alcance integrado en todos los modelos",
+      "alcance": "Hasta 6.5 pies (2m)",
+      "velocidad": "Más de 200 etiquetas por segundo",
+      "estandares": "EPC Clase 1 Gen 2 · EPC Gen 2 V2",
+      "frecuencias": "865-868 MHz (UE) · 902-928 MHz (EE.UU.)"
+    },
+    "escaneo": {
+      "motores_disponibles": [
+        "SR500 1D/2D — captura en todas condiciones incluyendo luz solar brillante",
+        "SR560 1D/2D — buscador 2D mejorado · alta tolerancia de movimiento",
+        "AC670 Advanced Range Color 1D/2D — hasta 100 pies (30m) con foto a color"
+      ]
+    },
+    "camara_posterior": {
+      "principal": "50 MP con píxel 0.6 µm · autofoco PDAF · flash LED equilibrado · HDR · modo linterna",
+      "alternativa": "50 MP con píxel 1 µm · QPD AF (opcional)",
+      "ultra_gran_angular": "13 MP · autofoco PDAF · infinity desde 5 cm (opcional)"
+    },
+    "camara_frontal": "8 MP · enfoque fijo",
+    "tof": "Sensor iTOF disponible en algunos SKU",
+    "nfc": {
+      "estandares": "ISO 14443 tipo A y B · Mifare · FeliCa · ISO 15693 · NFC Forum · Mifare Desfire EV1/EV2/EV3",
+      "capacidades": "EMVCO Read Range 2 · emulación tarjeta host · pagos sin contacto · Apple ECP1.0/2.0 · Google Smart Tap · VAS"
+    },
+    "gps": "GPS · GLONASS · a-GLONASS · Galileo · Beidou · QZSS · Triple Banda GNSS L1+L5+L2 · soporta XTRA (solo WWAN SKU)",
+    "audio": "Altavoces estéreo · 2 micrófonos · USB-C o BLE Audio 5.3 · VoNR · VoLTE · VoIP PTT · cancelación de eco con IA",
+    "bateria": {
+      "estandar": "5000 mAh (19.45 Wh) · PowerPrecision+",
+      "extendida": "7240 mAh (28.16 Wh) · PowerPrecision+",
+      "inalambrica": "5000 mAh compatible Qi",
+      "carga_rapida": "0 a 70% en 45 minutos",
+      "cambio_caliente": true
+    },
+    "puertos": "USB tipo C (USB 3.1) inferior · E/S posterior USB 2.0",
+    "botones": "Botones duales de escaneo exclusivos · botón PTT · volumen arriba/abajo",
+    "notificaciones": "Tono audible · LED multicolor · vibración",
+    "resistencia_caidas": {
+      "amb_temp": "8 pies (2.44m) sobre concreto a temperatura ambiente · MIL-STD-810H",
+      "temp_extrema": "6 pies (1.83m) de -20°C a +50°C",
+      "con_funda": "9 pies (2.74m) a temperatura ambiente · 7 pies (-20°C a +50°C)"
+    },
+    "resistencia_golpes": "2000 impactos desde 1.6 pies (0.5m) · 2000 desde 3.3 pies con funda",
+    "sellado": "IP68 + IP65 · IEC 60529",
+    "temperatura_operacion": "-20°C a 50°C / -4°F a 122°F",
+    "temperatura_almacenamiento": "-40°C a 70°C / -40°F a 158°F",
+    "humedad": "5% a 95% sin condensación",
+    "esd": "+/-20 kV descarga de aire · +/-8 kV directa · +/-10 kV indirecta",
+    "dimensiones": "163.15 × 77.9 × 15.5 mm",
+    "peso": {
+      "bateria_5000": "273g / 9.63 oz",
+      "bateria_7240": "303g / 10.69 oz"
+    },
+    "normativa_ambiental": "RoHS 2011/65/UE · REACH SVHC 1907/2006 · EPEAT Gold Certified",
+    "garantia": "1 año estándar"
+  },
+  "sensores_interactivos": [
+    "Sensor de luz — ajuste automático de brillo",
+    "Giroscopio 3 ejes + acelerómetro 3 ejes",
+    "Magnetómetro eCompass",
+    "Sensor de presión/barómetro (solo WWAN SKU)",
+    "Sensor de proximidad"
+  ],
+  "zebra_dna": "DataWedge · Device Tracker · Enterprise Home Screen · StageNow · WorryFree WiFi · PTT Express · Workforce Connect PTT Pro · Workforce Connect Voice · Identity Guardian · Device Guardian",
+  "mercados_aplicaciones": {
+    "vendedores_retail": ["Verificación de precios/inventario", "Operación omnicanal BOPIS/BOPAC", "Localizador de artículos", "POS móvil", "Ventas asistidas", "Administración de tareas", "Reabastecimiento", "Administración de precios", "Inventario/conteos"],
+    "gerentes_retail": ["Administración de fuerza laboral", "Planogramas", "Cumplimiento de promociones", "Comercialización", "Gestión administrativa"],
+    "tecnico_campo": ["Administración de activos", "Inventario de partes", "Facturación/POS móvil", "Programación"],
+    "postal_mensajeria": ["Prueba de entrega/condición", "Administración de activos", "Facturación/POS móvil", "Servicios de localización"]
+  },
+  "imagen_producto": "/IMG/02_Handhelds/tc501-photography-website-postal-worker-drop-off-close-up-1x1-3600.jpg",
+  "imagenes_adicionales": [
+    "/IMG/02_Handhelds/brand-photography-lifestyle-employee-scanning-box-handheld-mobile-computer-tablet-16x9-3600x2025.png",
+    "/IMG/02_Handhelds/transportation-logistics-photography-lifestyle-warehouse-worker-using-handheld-barcode-scanner-16x9-3600x2025.jpg"
+  ],
+  "pdf_path": "/pdf_zebra/hoja-de-especificaciones-de-la-computadora-móvil-tc501.pdf",
+  "pdf_disponible": true,
+  "contacto_smpc": {
+    "telefono": "5517834605",
+    "email": "ventas@mainservicepc.com",
+    "web": "https://mainservicepc.com"
+  }
+}

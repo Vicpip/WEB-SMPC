@@ -1,0 +1,8 @@
+# Headers para Cloudflare Pages (legacy)
+# En producción VPS los headers los maneja Nginx
+
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()

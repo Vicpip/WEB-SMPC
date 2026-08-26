@@ -1,0 +1,102 @@
+{
+  "id": "ds3600-sr",
+  "nombre": "DS3600-SR",
+  "modelos": ["DS3608-SR (cableado)", "DS3678-SR (inalámbrico)"],
+  "categoria": "scanners",
+  "subcategoria": "industrial",
+  "serie": "DS3600",
+  "tagline": "Rendimiento imbatible para la captura de códigos de barras 1D/2D de alcance estándar",
+  "descripcion_corta": "Escáner ultrarresistente para almacén y manufactura. Alcance estándar hasta 7 ft (2.1m), caídas desde 10 ft (3m), sellado doble IP65/IP68 y más de 100,000 escaneos por carga.",
+  "descripcion_larga": "La productividad de sus trabajadores de almacén y manufactura depende de la calidad de sus escáneres. El DS3600-SR permite la captura confiable de códigos de barras 1D y 2D con alcances estándar, desde proximidad hasta casi 5 ft/1.5m de distancia. Diseñado para los entornos más hostiles, el DS3600-SR es prácticamente indestructible, con resistencia a caídas mejorada hasta 10 ft/3m sobre concreto y sellado doble IP65/IP68.",
+  "caracteristicas_clave": [
+    "Tecnología PRZM Intelligent Imaging — captura al instante cualquier código 1D/2D",
+    "Captura códigos dañados, sucios, mal impresos y bajo retractilado",
+    "Caídas desde 10 ft/3m sobre concreto (DS36X8) · 7500 golpes",
+    "Sellado doble IP65/IP68 — resistente al polvo y sumergible completamente",
+    "Más de 100,000 escaneos por carga con batería PowerPrecision+",
+    "Base con sellado IP65 — primera en su familia · 250,000 inserciones",
+    "Tecnología Connect+ para carga confiable y libre de corrosión",
+    "Label Parse+ para captura instantánea de información GS1",
+    "Multi-Code Data Formatting (MDF) — hasta 20 códigos con una sola lectura",
+    "Virtual Tether — alerta cuando el escáner se aleja de la base",
+    "Compatible con Digimarc® — códigos de barras de marca de agua digital",
+    "Network Connect for Automation — conexión directa a red Ethernet industrial"
+  ],
+  "especificaciones": {
+    "fisico": {
+      "dimensiones_cableado": "18.5 × 7.6 × 13.2 cm / 7.3 × 3.0 × 5.2 in",
+      "dimensiones_inalambrico": "18.5 × 7.6 × 14.2 cm / 7.3 × 3.0 × 5.6 in",
+      "peso_cableado": "305g / 10.76 oz",
+      "peso_inalambrico": "407g / 14.34 oz",
+      "color": "Verde industrial"
+    },
+    "rendimiento": {
+      "sensor": "1280 × 800 píxeles",
+      "iluminacion": "Un (1) LED de 660 nm",
+      "puntero": "LED de 610 nm",
+      "campo_visual": "Horizontal: 42° · Vertical: 28°",
+      "contraste_minimo": "Diferencia reflectante mínima del 15%",
+      "sesgo_inclinacion_rotacion": "±60° / ±60° / ±360°",
+      "lecturas_por_carga": "Más de 100,000"
+    },
+    "bateria": {
+      "tipo": "Li-Ion PowerPrecision+ recargable",
+      "capacidad": "3100 mAh"
+    },
+    "interfaces_host": "USB · RS232 · Cuña de teclado · Ethernet industrial (EtherNet/IP · Profinet · Modbus TCP · TCP/IP)",
+    "alimentacion": {
+      "host": "4.5 V CC mín · 5.5 V CC máx",
+      "externa": "11.4 V CC mín · 12.6 V CC máx"
+    },
+    "conectividad_inalambrica": {
+      "bluetooth": "Clase 1 · versión 4.0 LE · puerto serie SPP · perfiles HID",
+      "velocidad_datos": "3 Mbit/s (2.1 Mbit/s) convencional · 1 Mbit/s (0.27 Mbit/s) BLE",
+      "alcance_radio": "Clase 1: mínimo 300 ft (100m) en línea directa · Clase 2: mínimo 30 ft (10m)"
+    },
+    "ambiente": {
+      "temperatura_operacion_cableado": "-30°C a 50°C / -22°F a 122°F",
+      "temperatura_operacion_inalambrico": "-20°C a 50°C / -4°F a 122°F",
+      "temperatura_almacenamiento": "-40°C a 70°C / -40°F a 158°F",
+      "humedad": "5% a 95% sin condensación",
+      "caidas": {
+        "DS36X8": "10 ft / 3m a temperatura ambiente",
+        "DS3678": "8 ft / 2.4m de -20°C a 50°C",
+        "DS3608": "8 ft / 2.4m de -30°C a 50°C"
+      },
+      "golpes": "7500 giros en 3.3 pies / 1m",
+      "sellado": "Escáner: IP65 + IP68 · Base FLB: IP65",
+      "esd": "±25 kV descarga de aire · ±10 kV descarga directa · ±10 kV indirecta"
+    },
+    "simbologias": {
+      "1D": "Code 39 · Code 128 · Code 93 · Codabar/NW7 · Code 11 · MSI Plessey · UPC/EAN · I 2 of 5 · Korean 3 of 5 · GS1 DataBar · Base 32",
+      "2D": "PDF417 · Micro PDF417 · códigos compuestos · TLC-39 · Aztec · DataMatrix · MaxiCode · QR Code · Micro QR · Han Xin · códigos postales",
+      "especiales": "Digimarc® · soporte para IUID"
+    },
+    "rangos_decodificacion": {
+      "Code_128_5mil": "De 3.3 cm a 17 cm / 1.3 a 6.7 in",
+      "Code_128_20mil": "De 7.1 cm a 71.1 cm / 2.8 a 28 in",
+      "Code_128_40mil": "De 4.4 cm a 152.4 cm / 1.7 a 60 in",
+      "Datamatrix_7_5mil": "De 4.8 cm a 15.2 cm / 1.9 a 6 in",
+      "Datamatrix_10mil": "De 3.5 cm a 21.8 cm / 1.4 a 8.6 in"
+    },
+    "garantia": "Escáner y base: 36 meses · Batería: 12 meses"
+  },
+  "datacapture_dna": ["123Scan", "Blood Bag Parse+", "Label Parse+", "Multi-code Data Formatting", "PowerPrecision+", "Preferred Symbol", "PRZM Intelligent Imaging", "Remote Diagnostics", "Remote Management", "Scanner Control Application", "ScanSpeed Analytics", "Scan-to-Connect", "Software Development Kit", "UDI Scan+", "Virtual Tether", "WiFi Friendly Mode"],
+  "mercados_aplicaciones": {
+    "almacenamiento_manufactura": ["Captura de códigos de barras 1D de alcance estándar", "Captura 1D de alcance extendido", "Captura 1D/2D de alcance estándar", "DPM de marcado directo de piezas", "Captura de alta densidad", "Captura de alcance extendido", "Versatilidad con teclado y pantalla"]
+  },
+  "imagen_producto": "/IMG/05_Scanners/ds3600-app-manufacturing-ultra-rugged-scanner-5x4-3600.jpg",
+  "imagenes_adicionales": [
+    "/IMG/05_Scanners/DS3600XR/ds3600-xr-photography-product-group.jpg",
+    "/IMG/05_Scanners/DS3600XR/ds3608-xr-photography-product-render-utility-front-left-1x1-800x800.png",
+    "/IMG/05_Scanners/DS3600XR/ds3608-xr-photography-product-render-utility-front-right-1x1-800x800.png",
+    "/IMG/05_Scanners/DS3600XR/gov-photography-application-ds3600-navy-aircraft-carrier-inventory-v2.jpg"
+  ],
+  "pdf_path": "/pdf_zebra/hoja-de-especificaciones-de-la-escáner-ultrarresistente-de-alcance-estándar-ds3600-sr.pdf",
+  "pdf_disponible": true,
+  "contacto_smpc": {
+    "telefono": "5517834605",
+    "email": "ventas@mainservicepc.com",
+    "web": "https://mainservicepc.com"
+  }
+}

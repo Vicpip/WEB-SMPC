@@ -1,0 +1,111 @@
+{
+  "id": "fx7500",
+  "nombre": "FX7500",
+  "modelos": ["FX7500-2 (2 puertos)", "FX7500-4 (4 puertos)"],
+  "categoria": "rfid",
+  "subcategoria": "fixed-rfid",
+  "tagline": "Lector fijo de RFID avanzado para entornos empresariales",
+  "descripcion_corta": "El lector RFID fijo de referencia para implementaciones empresariales. Hasta 1200+ etiquetas/segundo en modo FM0, PoE integrado, configuraciones de 2 y 4 puertos y arquitectura Linux con LLRP y RFID Reader Management.",
+  "descripcion_larga": "Cuanto más rápido se mueva su negocio, más le exigirán sus aplicaciones críticas a un lector de RFID. Zebra creó una nueva tecnología de radio RFID diseñada específicamente para brindar velocidades de lectura más rápidas y precisas y un desempeño más constante. Luego combinó el radio con una nueva arquitectura de red más versátil basada en Linux que integra las herramientas y las interfaces de estándares abiertos necesarios para una implementación rápida y sencilla. El resultado es un lector que define un nuevo estándar de desempeño, con rendimiento máximo a toda hora, excelente sensibilidad del lector y mejor rechazo de interferencia, a un costo más bajo por lectura.",
+  "caracteristicas_clave": [
+    "Hasta 1200+ etiquetas por segundo en modo FM0 — mejor de su clase",
+    "Mayor sensibilidad, mejor rechazo de interferencia y cancelación de eco",
+    "PoE integrado — colócalo donde lo necesites sin tomacorriente adicional",
+    "Configuraciones de 2 (FX7500-2) y 4 puertos (FX7500-4) monoestáticos TNC",
+    "Detección automática al conectarse a la red",
+    "Archivos de configuración predefinidos — verificación instantánea de instalación",
+    "RFID Reader Management vía cloud — gestión centralizada de toda la flota",
+    "Calificado para cableado plenum — instalable en muros y techos",
+    "IoT Connector para datos cloud sin programación",
+    "Compatibilidad IPv6, FIPS y TLS para seguridad de red",
+    "Puerto host USB con adaptadores de terceros para Wi-Fi y Bluetooth",
+    "Modo automático y capacidad para alojar aplicaciones de terceros"
+  ],
+  "especificaciones": {
+    "sistema": {
+      "procesador": "Texas Instruments AM3505 · 600 MHz",
+      "sistema_operativo": "Linux",
+      "memoria": "512 MB Flash · 256 MB DRAM",
+      "actualizaciones_firmware": "Capacidades de actualización remota basadas en la web"
+    },
+    "rfid": {
+      "velocidad_maxima": "Hasta 1200+ etiquetas por segundo (modo FM0)",
+      "sensibilidad_receptor": "-82 dBm",
+      "protocolo_aereo": "EPCglobal UHF Clase 1 Gen 2 · ISO 18000-6C",
+      "frecuencia_global": "902-928 MHz (máximo) · 865-868 MHz (Europa/países que usan parte de esta banda)",
+      "frecuencia_eeuu": "902-928 MHz",
+      "potencia_transmision": {
+        "poe_plus_12_48v": "+10 a +31.5 dBm",
+        "poe": "+10 a +30.0 dBm"
+      },
+      "puertos_antena": {
+        "FX7500-2": "2 puertos monoestáticos (TNC polaridad inversa)",
+        "FX7500-4": "4 puertos monoestáticos (TNC polaridad inversa)"
+      },
+      "protocolo_host": "LLRP",
+      "protocolos_administracion": "RM 1.0.1 (XML vía HTTP/HTTPS y unión SNMP) · RDMP"
+    },
+    "conectividad": {
+      "ethernet": "Ethernet 10/100 BaseT (RJ45) compatible con PoE",
+      "usb": "Cliente USB (tipo B)* · Puerto host USB (tipo A)*",
+      "nota_usb": "Las configuraciones sin centro USB requieren un puerto USB externo para funcionalidad completa",
+      "gpio": "2 entradas · 3 salidas · aisladas ópticamente (bloque de terminal de carga)",
+      "alimentacion": "PoE · PoE+ · +24 VDC (aprobado UL) · Compatible 12-48V DC"
+    },
+    "red": {
+      "servicios": "DHCP · HTTPS · FTPS · SFPT · SSH · HTTP · FTP · SNMP · NTP",
+      "pila": "IPv4 · IPv6",
+      "seguridad": "Seguridad de capa de transporte v1.2 · FIPS-140",
+      "direccionamiento": "Estático y dinámico"
+    },
+    "api": {
+      "host": "EMDK para .NET, C y Java",
+      "integradas": "SDK para C y Java"
+    },
+    "ambiente": {
+      "temperatura_operacion": "-20°C a 55°C / -4°F a 131°F",
+      "temperatura_almacenamiento": "-40°C a 70°C / -40°F a 158°F",
+      "humedad": "5% a 95% sin condensación",
+      "golpe_vibracion": "MIL-STD-810G"
+    },
+    "fisico": {
+      "dimensiones": "19.56 × 14.99 × 4.32 cm / 7.7 × 5.9 × 1.7 in",
+      "peso": "0.86 kg / 1.9 lb ± 0.1 lb",
+      "material_carcasa": "Aluminio moldeado · lámina metálica · plástico",
+      "estado_visual": "LED multicolores: Alimentación · Actividad · Estado · Aplicaciones",
+      "montaje": "Chaveta y VESA estándar (75 mm × 75 mm)"
+    },
+    "cumplimiento_normativo": {
+      "seguridad": "UL 60950-01 · UL 2043 · IEC 60950-1 · EN 60950-1",
+      "rf_emi_emc": "FCC Parte 15 · RSS 210 · EN 302 208 · ICES-003 Clase B · EN 301 489-1/3",
+      "sar_mpe": "FCC 47CFR2: OET Boletín 65 · EN 50364",
+      "otro": "RoHS · WEEE",
+      "calificacion_plenum": "Calificado para área de cableado plenum — instalable en muros y techos"
+    },
+    "garantia": "1 año — contra defectos de mano de obra y materiales siempre que no se haya modificado el producto"
+  },
+  "rfid_reader_management": {
+    "descripcion": "MotionWorks Enterprise RFID Reader Management — implementa y administra fácilmente una red de lectores RFID pasivos de Zebra",
+    "caracteristicas": [
+      "Compatible con portafolio completo de lectores RFID de Zebra",
+      "Configuración y monitoreo del estado desde aplicación consolidada en la nube",
+      "Sin necesidad de herramientas separadas para administrar diferentes tipos de lectores"
+    ]
+  },
+  "iot_connector": "Obtiene datos de dispositivos periféricos compatibles con la nube de manera simple y uniforme · sin programación · protocolos IoT estándar",
+  "mercados_aplicaciones": {
+    "almacen_distribucion": ["Almacenamiento/distribución"],
+    "retail": ["Retail"],
+    "manufactura": ["Fabricación"],
+    "transporte": ["Caso de transporte"]
+  },
+  "imagen_producto": null,
+  "imagenes_adicionales": [],
+  "pdf_path": "/pdf_zebra/hoja-de-especificaciones-del-lector-fijo-de-rfid-fx7500.pdf",
+  "pdf_disponible": true,
+  "contacto_smpc": {
+    "telefono": "5517834605",
+    "email": "ventas@mainservicepc.com",
+    "web": "https://mainservicepc.com"
+  }
+}
